@@ -258,7 +258,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 8022431000006111,Nephrotic syndrome due to type 1 diabetes mellitus,^ESCTNE802243,,71721000119101,3013474017,,31
 7598001000006110,Childhood nephrotic syndrome,^ESCTCH759800,,705065000,3022950016,,31
 8091151000006111,Nephrotic syndrome co-occurrent and due to systemic lupus erythematosus,^ESCTNE809115,,295111000119108,3320186012,,31
-8027251000006115,History of nephrotic syndrome,^ESCTHI802725,,90171000119101,3040364010,,31
 7958111000006111,"Congenital nephrotic syndrome, epidermolysis bullosa, pulmonary disease syndrome",^ESCTCO795811,,733453005,3499462019,,31
 7761921000006113,Multi-drug resistant nephrotic syndrome,^ESCTMU776192,,717760006,3310187016,,31
 3222421000006116,MCNS - Minimal change nephrotic syndrome,^ESCTMC322242,,44785005,1230136011,,32
@@ -501,7 +500,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 2682791000006113,Idiopathic granulomatous interstitial nephropathy,^ESCTID268279,,11480007,19857012,,31
 12036181000006110,Reflux nephropathy of right kidney due to vesicoureteral reflux,^ESCT1203618,,765780006,3659719018,,31
 7830671000006116,"Congenital cataract, nephropathy, encephalopathy syndrome",^ESCTCO783067,,722381004,3331766015,,31
-8241691000006114,H/O: diabetic nephropathy,^ESCTHO824169,,774521000000103,1730211000000119,,31
 3043331000006113,Hypercalcaemic nephropathy,^ESCTHY304333,,33763006,485627019,,31
 7587751000006114,Nephropathy induced by lead,^ESCTNE758775,,704204003,3012076019,,31
 5095241000006114,Macroglobulinemic nephropathy,^ESCTMA509524,,236511006,354525016,,31
@@ -601,10 +599,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 2962431000006117,ARPKD - Autosomal recessive polycystic kidney disease,^ESCTAR296243,,28770003,1226062018,,32
 354612017,Accelerated rejection of renal transplant,SP08C,SP08C00,236572007,354612017,,32
 3655991000006116,Acquired polycystic kidney disease,^ESCTAC365599,,71064009,118025018,,31
-8117051000006114,Active on kidney transplant waiting list,^ESCTAC811705,,365061000000106,688751000000111,,31
-8117121000006116,Active on kidney transplant waiting list with failing graft,^ESCTAC811712,,365151000000109,688931000000118,,31
-8117111000006112,Active on paired exchange kidney transplant waiting list,^ESCTAC811711,,365131000000102,688891000000111,,31
-8117131000006118,Active on urgent kidney transplant waiting list,^ESCTAC811713,,365161000000107,688951000000113,,31
 5335381000006115,Adult type polycystic kidney disease type 1,^ESCTAD533538,,253878003,377977013,,31
 5335411000006117,Adult type polycystic kidney disease type 2,^ESCTAD533541,,253879006,2765151017,,31
 7615351000006110,Anaemia co-occurrent and due to chronic kidney disease,^ESCTAN761535,,707323002,3029736015,,31
@@ -635,8 +629,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 12491211000006117,Autosomal dominant polycystic kidney disease,^ESCT1249121,,28728008,483965010,,31
 12029941000006110,Autosomal dominant polycystic kidney disease type 1 with tuberous sclerosis,^ESCT1202994,,765331004,3657949015,,31
 1226060014,Autosomal recessive polycystic kidney disease,PD110-1,PD11011,28770003,1226060014,,32
-7507471000006112,Awaiting renal transplant,^ESCTAW750747,,698306007,2973945012,,31
-7970091000006119,Awaiting renal transplant,^ESCTAW797009,,1721000119108,2916925011,,31
 1409014,Benign hypertensive renal disease,G221,G221.00,193003,1409014,,32
 7510311000006111,Benign hypertensive renal disease with renal failure,^ESCTBE751031,,698591006,2974754013,,31
 8104101000006118,CKD (chronic kidney disease stage) 1 with proteinuria,^ESCTCK810410,,324121000000109,1677051000000115,,27
@@ -681,11 +673,7 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 7714901000006119,Chronic kidney disease 5d,^ESCTCH771490,,714152005,3298467018,,31
 7714931000006110,Chronic kidney disease 5t,^ESCTCH771493,,714153000,3298659016,,31
 408381000000119,Chronic kidney disease annual review,6AA,6AA..00,249171000000102,408381000000119,,1
-3527814014,Chronic kidney disease clinical management plan,^ESCT1167738,,737429003,3527814014,,31
-7807041000006114,Chronic kidney disease clinical management plan,^ESCTCH780704,,720701005,3321820013,,31
 1823941000006114,Chronic kidney disease confirmed,EMISNQCH103,,1823941000006105,1823941000006114,,27
-1825111000006112,Chronic kidney disease diagnosis discussed with patient,EMISNQCH107,,1825111000006108,1825111000006112,,32
-1770901000006119,Chronic kidney disease diagnosis reviewed,EMISNQCH78,,1770901000006103,1770901000006119,,1
 8087041000006116,Chronic kidney disease due to benign hypertension,^ESCTCH808704,,284961000119106,3040880014,,31
 8032721000006117,Chronic kidney disease due to hypertension,^ESCTCH803272,,104931000119100,2983529012,,31
 7827981000006112,Chronic kidney disease due to systemic infection,^ESCTCH782798,,722150000,3330905018,,31
@@ -695,8 +683,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 8030331000006117,Chronic kidney disease due to type 1 diabetes mellitus,^ESCTCH803033,,96441000119101,3013075011,,31
 7966871000006118,Chronic kidney disease due to type 2 diabetes mellitus,^ESCTCH796687,,771000119108,3013487011,,31
 8030341000006110,Chronic kidney disease due to type I diabetes mellitus,^ESCTCH803034,,96441000119101,3035113015,,31
-1856481000006117,Chronic kidney disease follow-up,EMISNQCH157,,1856481000006101,1856481000006117,,40
 7827951000006116,Chronic kidney disease following excision of renal neoplasm,^ESCTCH782795,,722149000,3330900011,,31
 7702321000006115,Chronic kidney disease mineral and bone disorder,^ESCTCH770232,,713313000,3288821013,,31
-407481000000111,Chronic kidney disease monitoring,66i,66i..00,248721000000108,407481000000111,,1
 2002941000006114,Chronic kidney disease monthly review,EMISNQCH952,,2002941000006105,2002941000006114,,1

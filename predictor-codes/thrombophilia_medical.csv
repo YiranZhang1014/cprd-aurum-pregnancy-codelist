@@ -14,7 +14,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 7266601000006110,Thrombophilia due to hormone therapy,^ESCTTH726660,,442654007,2817887012,,31
 7267671000006119,Thrombophilia due to antineoplastic agent therapy,^ESCTTH726767,,442760001,2820934014,,31
 7257401000006119,Thrombophilia due to trauma,^ESCTTH725740,,441945008,2818196013,,31
-7256541000006119,History of thrombophilia,^ESCTHI725654,,441882000,2818119019,,31
 7245461000006110,Thrombophilia due to antiphospholipid antibody,^ESCTTH724546,,441079006,2791060010,,31
 12351751000006111,Thrombophilia caused by vascular device,^ESCT1235175,,442363001,3676088014,,31
 7254821000006118,Thrombophilia due to immobilization,^ESCTTH725482,,441762006,2817944013,,31
@@ -33,9 +32,7 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 7118851000006111,Upper gastrointestinal haemorrhage associated with hypercoagulability state,^ESCTUP711885,,430349003,2765491013,,31
 3746101000006111,Hypercoagulability state,^ESCTHY374610,,76612001,127223015,,31
 3746111000006114,Hypercoagulable state,^ESCTHY374611,,76612001,127225010,,31
-8030771000006115,History of hypercoagulable state,^ESCTHI803077,,97681000119106,3036927017,,31
 3746121000006118,Hypercoagulability,^ESCTHY374612,,76612001,127226011,,31
-7256551000006117,History of hypercoagulable disorder,^ESCTHI725655,,441882000,2818118010,,31
 7854481000006113,Hypercoagulability syndrome due to glycosylphosphatidylinositol deficiency,^ESCTHY785448,,724344004,3434248011,,31
 7118861000006113,Upper gastrointestinal hemorrhage associated with hypercoagulability state,^ESCTUP711886,,430349003,2772229012,,31
 7226651000006115,Hereditary hypercoagulable disorder,^ESCTHE722665,,439698008,2794142011,,32
@@ -72,7 +69,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 2476081000000110,Antithrombin III deficiency type II,D30A2,D30A200,973291000000107,2476081000000110,,32
 1233987014,Protein C deficiency,D30B,D30B.00,76407009,1233987014,,32
 1676381000006119,Antithrombin III deficiency,EMISNQAN11,,36351005,60666016,,32
-1992261000006110,VTE risk assessment - known thrombophilia,EMISNQVT5,,1992261000006106,1992261000006110,,32
 6973381000006114,Activated protein C resistance,^ESCTAC697338,,421527008,2622800015,,31
 3085841000006116,Antithrombin 3 deficiency,^ESCTAN308584,,36351005,3036248010,,31
 7220831000006112,Hereditary protein C deficiency,^ESCTHE722083,,439274008,2791269015,,31

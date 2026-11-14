@@ -159,8 +159,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 264682013,Diabetic on insulin,66A5,66A5.00,170747006,264682013,,1
 264707013,Diabetic - good control,66AI,66AI.00,170763003,264707013,,1
 264716012,Diabetic - poor control NOS,66AJz,66AJz00,268519009,401531012,,27
-264717015,Diabetic - cooperative patient,66AK,66AK.00,170769004,264717015,,1
-264718013,Diabetic-uncooperative patient,66AL,66AL.00,170770003,264718013,,1
 292475010,Diabetes mellitus NOS with no mention of complication,C100z,C100z00,111552007,178796018,,32
 292478012,Other specified diabetes mellitus with ketoacidosis,C101y,C101y00,420422005,2616611010,,32
 292479016,Diabetes mellitus NOS with ketoacidosis,C101z,C101z00,420422005,2616611010,,32
@@ -361,7 +359,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 354316011,Kidney disorder due to diabetes mellitus,C314-1,C314.11,127013003,3688488015,,32
 354508018,Clinical diabetic nephropathy,K08yA-1,K08yA11,236500003,354508018,,32
 354509014,Proteinuric diabetic nephropathy,K08yA,K08yA00,236500003,354509014,,32
-453100011,H/O: Admission in last year for diabetes foot problem,14F4,14F4.00,309635005,453100011,,32
 455408014,Advanced diabetic retinal disease,F4205,F420500,311782002,455408014,,32
 1230890017,Autonomic neuropathy due to diabetes,F1711,F171100,50620007,1230890017,,32
 1484887015,O/E - diabetic maculopathy present both eyes,2BBL,2BBL.00,390854003,1484887015,,27
@@ -398,93 +395,24 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 10928019,Diabetes mellitus associated with genetic syndrome,ESCTDI18,,5969009,10928019,,32
 125705011,Diabetes mellitus due to insulin receptor antibodies,ESCTDI19,,75682002,125705011,,32
 216195015,Diabetes care by hospital only,66AU,66AU.00,243860001,364695019,,1
-250447011,Diabetic diet,13B1,13B1.00,160670007,250447011,,17
-251187019,Diabetic association member,13Y1,13Y1.00,161102006,251187019,,17
-257620012,Hb. A1C 7-10% - borderline,42W2,42W2.00,165680008,257620012,,11
-257621011,Hb. A1C > 10% - bad control,42W3,42W3.00,165681007,257621011,,11
-257623014,Hb. A1C - diabetic control,42WZ,42WZ.00,269823000,404444016,,11
 259365016,Glucose tolerance test indicates diabetes mellitus,44V3,44V3.00,166928007,2817641015,,34
-264676010,Diabetic monitoring,66A,66A..00,170742000,264676010,,1
-264677018,Initial diabetic assessment,66A1,66A1.00,170743005,264677018,,1
-264678011,Follow-up diabetic assessment,66A2,66A2.00,170744004,264678011,,1
-264693010,Has seen dietician - diabetes,66A8,66A8.00,170752001,264693010,,1
-264695015,Understands diet - diabetes,66A9,66A9.00,170753006,264695015,,1
-264701014,Fundoscopy - diabetic check,66AD,66AD.00,170757007,264701014,,1
-264704018,Diabetic drug side effects,66AG,66AG.00,170760000,264704018,,5
-264705017,Diabetic treatment changed,66AH,66AH.00,170761001,264705017,,1
-264706016,Conversion to insulin,66AH0,66AH000,170762008,264706016,,1
-264719017,Diabetic - follow-up default,66AM,66AM.00,170771004,264719017,,1
-264720011,Date diabetic treatment start,66AN,66AN.00,170772006,264720011,,1
-264723013,Diabetes: practice programme,66AP,66AP.00,170774007,264723013,,1
-264724019,Diabetes: shared care programme,66AQ,66AQ.00,170775008,264724019,,1
-264726017,Diabetes management plan given,66AR,66AR.00,170742000,264676010,,1
-264729012,Diabetic monitoring NOS,66AZ,66AZ.00,170742000,264676010,,1
-282568013,Diabetic crisis monitoring,8A12,8A12.00,182780004,282568013,,32
 282570016,Diabetic stabilisation,8A13,8A13.00,182781000,282570016,,32
 283544013,Diabetic emergency hospital admission,8H2J,8H2J.00,183472000,3082988012,,40
 283584016,Non-urgent diabetic admission,8H3O,8H3O.00,183506001,283584016,,40
-285753018,Diabetes monitoring default,9OL3,9OL3.00,185755005,285753018,,37
-330806013,Adverse reaction to insulins and antidiabetic agents NOS,TJ23z,TJ23z00,430400006,2708697011,,5
 356078011,Secondary endocrine diabetes mellitus,ESCTSE11,,237601000,356078011,,32
 356111014,Insulin-dependent diabetes mellitus secretory diarrhoea syndrome,ESCTIN27,,237618001,356111014,,32
 356118015,Diabetes-deafness syndrome maternally transmitted,ESCTDI21,,237619009,356118015,,32
-405057014,Diabetes monitored,9OLA-1,9OLA.11,270445003,405057014,,37
-408811014,DTSQs (Diabetes Treatment Satisfaction Questionnaire status version) score,3883,3883.00,765147009,3657199015,,3
-448261010,Seen by diabetic liaison nurse,9N2i,9N2i.00,305738006,448261010,,37
-449540010,Discharge by diabetic liaison nurse,ESCTDI1,,306499007,449540010,,40
-451410016,O/E - Right diabetic foot at risk,2G5A,2G5A.00,308105005,451410016,,27
-451411017,O/E - Left diabetic foot at risk,2G5B,2G5B.00,308106006,451411017,,27
-453910015,Haemoglobin A1C - diabetic control finding,42c,42c..00,365845005,1206639010,,11
 454092018,Diabetic hyperosmolar non-ketotic state,ESCTDI23,,310505005,454092018,,32
-459694018,Diabetic lipid lowering diet,13AB,13AB.00,315207000,459694018,,17
-459695017,Diabetic weight reducing diet,13AC,13AC.00,315208005,459695017,,17
 486663012,Macular oedema,F42y9,F42y900,37231002,486663012,,32
-1227774019,[V]Dietary counselling in diabetes mellitus,ZV653-2,ZV65312,284350006,2575925018,,32
 1233307015,Wolfram syndrome,PKyP-1,PKyP.11,70694009,1233307015,,32
-1484875010,Seen by diabetologist,9N2d,9N2d.00,390842003,1484875010,,37
-1484883016,O/E - no right diabetic retinopathy,2BBJ,2BBJ.00,390850007,1484883016,,27
-1484886012,O/E - no left diabetic retinopathy,2BBK,2BBK.00,390853009,1484886012,,27
-1484888013,O/E - diabetic maculopathy absent both eyes,2BBM,2BBM.00,390855002,1484888013,,27
-1484923019,Refer to diabetic foot screener,8H7r,8H7r.00,390890005,1484923019,,40
-1488393013,O/E - Right diabetic foot at low risk,2G5E,2G5E.00,394671009,1488393013,,27
-1488394019,O/E - Right diabetic foot at high risk,2G5G,2G5G.00,394672002,1488394019,,27
-1488397014,O/E - Left diabetic foot at low risk,2G5I,2G5I.00,394675000,1488397014,,27
-1488398016,O/E - Left diabetic foot at high risk,2G5K,2G5K.00,394676004,1488398016,,27
-1488403015,O/E - Left diabetic foot at moderate risk,2G5J,2G5J.00,394681008,1488403015,,27
-1488404014,O/E - Right diabetic foot at moderate risk,2G5F,2G5F.00,394682001,1488404014,,27
 1488898011,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,C10FK,C10FK00,395204000,1488898011,,32
-1780386019,Diabetic foot examination,66Ab,66Ab.00,401191002,1780386019,,1
-2159170012,Patient on maximal tolerated therapy for diabetes,8BL2,8BL2.00,407569005,2159170012,,32
-2159854012,Diabetes key contact,918T,918T.00,932321000000105,2388971000000113,,37
-2159955012,Under care of diabetologist,9NN8,9NN8.00,408391001,2159955012,,37
-2159956013,Under care of diabetes specialist nurse,9NN9,9NN9.00,408392008,2159956013,,37
-2159958014,Under care of diabetic foot screener,9NND,9NND.00,408394009,2159958014,,37
-2159961010,Diabetic foot examination not indicated,8I6G,8I6G.00,408397002,2159961010,,32
-2159969012,Patient held diabetic record issued,9360,9360.00,408405001,2159969012,,37
-2160025013,Diabetic medicine,9b920,9b92000,408475000,2160025013,,37
 2160089017,Insulin autoimmune syndrome,C10J,C10J.00,408539000,2160089017,,32
 2160090014,Diabetes mellitus induced by non-steroid drugs,C10H,C10H.00,408540003,2160090014,,32
-2474309019,Diabetic foot examination declined,8I3W,8I3W.00,412752009,2474309019,,32
-2532974016,Transition of diabetes care options discussed,8CP2,8CP2.00,415744000,2532974016,,32
-2548271013,Agreeing on diabetes care plan,8CS0,8CS0.00,703040004,3006793017,,32
-2548430017,Discharged from care of diabetes specialist nurse,8Hg4,8Hg4.00,417467000,2548430017,,40
-2548633012,Provision of patient held diabetes record refused,8I57,8I57.00,763782001,3643843012,,32
 2549901010,Diabetic patient unsuitable for digital retinal photography,9OLD,9OLD.00,417681008,2549901010,,37
-16171000000110,Diabetes monitoring admin.NOS,9OLZ,9OLZ.00,713671000000109,1564911000000111,,37
-21631000000117,Diabetes monitoring administration,9OL,9OL..00,713671000000109,1564911000000111,,37
-63021000000116,Good compliance with diabetic diet,66AY,66AY.00,25351000000101,1749251000000114,,1
-63041000000111,Poor compliance with diabetic diet,66Aa,66Aa.00,25361000000103,1749271000000117,,1
 127041000006110,Steroid-induced diabetes,C11y0,C11y000,190447002,292667010,,5
 127051000006112,Steroid-induced diabetes mellitus without complication,C10B0,C10B000,190416008,292616012,,32
-147491000006111,Self-monitoring of blood glucose,8A17,8A17.00,308113006,451421013,,32
 189711000000119,Lipoatrophic diabetes mellitus without complication,C10M0,C10M000,112991000000101,189711000000119,,32
-301611000000118,Diabetes monitoring lower risk albumin excretion,66Ak,66Ak.00,199481000000100,1749411000000114,,1
-301641000000117,Diabetes monitoring higher risk albumin excretion,66Al,66Al.00,199491000000103,1749311000000117,,1
-308071000000112,Patient consent given for addition to diabetic register,93C4,93C4.00,202151000000105,308071000000112,,37
-468191000006114,Adverse reaction to insulins and antidiabetic agents,TJ23,TJ23.00,430400006,2708697011,,5
-607851000006113,Date diabetic treatment stopped,66AO,66AO.00,170773001,264721010,,1
 616241000006112,Diabetes mellitus induced by steroids,C10B,C10B.00,190447002,292667010,,5
-777231000006119,Diabetic monitoring - injection sites,66AA-1,66AA.11,268517006,401527018,,1
 850691000006118,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,C109K,C109K00,395204000,1488898011,,32
 881451000006113,Diabetes mellitus -adult onset,C1001-99,C100199,532411000000102,881451000006113,,32
 881461000006110,Diabetes+ketoacidosis -no coma,C101-99,C101.99,420422005,881461000006110,,32
@@ -980,4 +908,3 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 8033291000006116,Pre-existing diabetes mellitus in mother complicating childbirth,^ESCTPR803329,,106281000119103,3005790010,,32
 7500211000006117,Pre-existing diabetes mellitus in pregnancy,^ESCTPR750021,,609563008,2967860014,,32
 2287971000000119,Diabetes mellitus in remission,C10P,C10P.00,703136005,3007272014,,32
-845341000006111,Diabetes: shared care in pregnancy - diabetologist and obstetrician,66AX,66AX.00,24451000000107,61891000000110,,1

@@ -3,5 +3,3 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 4059561000006110,Haemolysis-elevated liver enzymes-low platelet count syndrome,^ESCTHA405956,,95605009,1217316013,,32
 819741000006116,"HELLP - Syndrome of haemolysis, elevated liver enzymes and low platelet",L12A,L12A.00,95605009,1217317016,,32
 4059591000006119,"HELLP - Syndrome of hemolysis, elevated liver enzymes and low platelet",^ESCTHE405959,,95605009,1218802013,,32
-7879381000006117,"H/O: HELLP (haemolysis, elevated liver enzymes, low platelet count) syndrome",^ESCTHO787938,,726513006,3450058016,,31
-7879411000006119,"H/O: HELLP (hemolysis, elevated liver enzymes, low platelet count) syndrome",^ESCTHO787941,,726513006,3450057014,,31

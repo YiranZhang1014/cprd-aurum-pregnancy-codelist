@@ -6,8 +6,3 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 7047391000006110,Intrauterine insemination with controlled ovarian hyperstimulation using donor sperm,^ESCTIN704739,,425644009,2676232013,,32
 7067061000006113,Intrauterine insemination with controlled ovarian hyperstimulation using partner sperm,^ESCTIN706706,,426968007,2676230017,,32
 4428781000006110,Ovarian hyperstimulation syndrome,^ESCTOV442878,,129635004,208461013,,32
-7584801000006114,Ovarian hyperstimulation syndrome care,^ESCTOV758480,,703967008,3011156012,,31
-8258781000006114,Ovarian hyperstimulation syndrome inpatient care plan,^ESCTOV825878,,806691000000104,1803431000000110,,31
-8258811000006111,Ovarian hyperstimulation syndrome care management,^ESCTOV825881,,806721000000108,1803511000000115,,31
-3517195011,Ovarian hyperstimulation syndrome inpatient care plan,^ESCT1166570,,736340002,3517195011,,31
-3530785016,Ovarian hyperstimulation syndrome care management,^ESCT1167963,,738071006,3530785016,,31

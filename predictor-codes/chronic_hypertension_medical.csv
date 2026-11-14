@@ -52,7 +52,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 3296351000006114,Hypertensive renal failure,^ESCTHY329635,,49220004,81984019,,32
 3117461000006115,Systemic arterial hypertension,^ESCTSY311746,,38341003,490278018,,32
 3552501000006119,Hypertensive cardiopathy,^ESCTHY355250,,64715009,107547017,,32
-2474335018,Hypertension clinical management plan,8CR4,8CR4.00,736286003,3517026016,,32
 299655012,Hypertensive heart disease NOS,G21zz,G21zz00,64715009,107545013,,32
 299675015,Hypertensive heart and renal disease NOS,G23z,G23z.00,86234004,143003017,,32
 530221000000112,Trial withdrawal of antihypertensive therapy,662r,662r.00,299561000000105,530221000000112,,1

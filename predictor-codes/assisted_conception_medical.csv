@@ -83,7 +83,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 7058811000006111,In vitro fertilisation with preimplantation genetic diagnosis,^ESCTIN705881,,426417003,2674393017,,32
 373481000000117,In vitro fertilisation (IVF) NOS,7M0hz,7M0hz00,52637005,496387017,,32
 855511000006115,In vitro fertilisation,EGTON81,,855511000006104,855511000006115,,32
-1704561000000117,History of in-vitro fertilisation,14e,14e..00,765291000000105,1704561000000117,,32
 783901000006116,Embryo transfer,7E0A0,7E0A000,75456002,125329018,,32
 1589521000006117,In vitro fertilis intra-cytoplasmic sperm inj and donor egg,7M0h3-1,7M0h311,426914002,2674401012,,32
 1589531000006119,In vitro fertil with pre-implantation for genetic diagnosis,7M0h4-1,7M0h411,426417003,2674391015,,32
@@ -94,9 +93,7 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 355089012,Gamete intrafallopian transfer,8C85,8C85.00,236912008,355089012,,32
 846401000006112,Gamete intrafallopian transfer,8C85-1,8C85.11,236912008,355089012,,32
 782801000006119,In-vitro fertilisation,8C8Z-1,8C8Z.11,52637005,1216714019,,32
-906421000006119,[RFC] In-vitro fertilisation,HNG0118,,906421000006103,906421000006119,,12
 325030019,Infection associated with artificial insemination,SP0D0,SP0D000,213200001,325030019,,32
-575421000006110,Complications of attempted introduction of embryo in embryo transfer,SP0D3,SP0D300,213203004,325034011,,32
 1227638018,[V]Gamete intrafallopian transfer,ZV261-2,ZV26112,236912008,355089012,,32
 1227642015,[V] IVF,ZV267-1,ZV26711,440691000000100,1008751000000119,,32
 460524013,[V]Other assisted fertilisation methods,ZV268,ZV26800,411101000000103,1008761000000116,,32
@@ -107,8 +104,6 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 12477131000006116,[X]Other assisted fertilisation methods,^ESCT1247713,,391241000000101,929591000000112,,32
 3532581000006112,Assisted fertilisation,^ESCTAS353258,,63487001,499602016,,32
 3532591000006110,Assisted fertilization,^ESCTAS353259,,63487001,105531015,,32
-4872191000006116,Complications of attempted introduction of fertilised ovum following in vitro fertilisation,^ESCTCO487219,,213202009,325032010,,32
-4872201000006118,Complications of attempted introduction of fertilized ovum following in vitro fertilization,^ESCTCO487220,,213202009,325033017,,32
 7507531000006113,Consultation for assisted reproductive procedure,^ESCTCO750753,,698311009,2973869012,,31
 7856161000006117,Complication of medically assisted reproduction,^ESCTCO785616,,724462007,3467353015,,31
 7952101000006111,Controlled ovarian stimulation,^ESCTCO795210,,732970000,3498491012,,31
@@ -137,10 +132,5 @@ MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescr
 8161441000006112,[V]IVF,^ESCTVI816144,,440691000000100,906651000000118,,32
 5100511000006114,ZIFT - Zygote intrafallopian transfer,^ESCTZI510051,,236914009,355092011,,31
 5100501000006111,Zygote intrafallopian transfer,^ESCTZY510050,,236914009,355094012,,31
-3517195011,Ovarian hyperstimulation syndrome inpatient care plan,^ESCT1166570,,736340002,3517195011,,31
 4428781000006110,Ovarian hyperstimulation syndrome,^ESCTOV442878,,129635004,208461013,,32
-7584801000006114,Ovarian hyperstimulation syndrome care,^ESCTOV758480,,703967008,3011156012,,31
-8258781000006114,Ovarian hyperstimulation syndrome inpatient care plan,^ESCTOV825878,,806691000000104,1803431000000110,,31
-3530785016,Ovarian hyperstimulation syndrome care management,^ESCT1167963,,738071006,3530785016,,31
-8258811000006111,Ovarian hyperstimulation syndrome care management,^ESCTOV825881,,806721000000108,1803511000000115,,31
 5100541000006113,TEST - Tubal embryo stage transfer,^ESCTTE510054,,236915005,355096014,,31
