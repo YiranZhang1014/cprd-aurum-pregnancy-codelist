@@ -1,0 +1,18 @@
+ICD10,ICD10_description 
+E03.0,Congenital hypothyroidism with diffuse goitre
+E03.1,Congenital hypothyroidism without goitre
+E03.2,Hypothyroidism due to medicaments and other exogenous substances
+E03.3,Postinfectious hypothyroidism
+E03.4,Atrophy of thyroid (acquired)
+E03.5,Myxoedema coma
+E03.8,Other specified hypothyroidism
+E03.9,"Hypothyroidism, unspecified"
+E05.0,Thyrotoxicosis with diffuse goitre
+E05.1,Thyrotoxicosis with toxic single thyroid nodule
+E05.2,Thyrotoxicosis with toxic multinodular goitre
+E05.3,Thyrotoxicosis from ectopic thyroid tissue
+E05.4,Thyrotoxicosis factitia
+E05.5,Thyroid crisis or storm
+E05.8,Other thyrotoxicosis
+E05.9,"Thyrotoxicosis, unspecified"
+E06.3,Autoimmune thyroiditis
