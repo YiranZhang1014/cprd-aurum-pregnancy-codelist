@@ -1,0 +1,9 @@
+ICD10,Description
+N97,Female infertility
+N97.0,Female infertility associated with anovulation
+N97.1,Female infertility of tubal origin
+N97.2,Female infertility of uterine origin
+N97.3,Female infertility of cervical origin
+N97.4,Female infertility associated with male factors
+N97.8,Female infertility of other origin
+N97.9,"Female infertility, unspecified"

@@ -1,9 +1,20 @@
-MedCodeId,OriginalReadCode,CleansedReadCode,Term,SnomedCTConceptId,SnomedCTDescriptionId,EmisCodeCategoryId
-44918014,N006,N006.00,Antiphospholipid syndrome,26843008,44918014,32
-2929831000006119,^ESCTAP292983,,APS - Antiphospholipid syndrome,26843008,1225127018,32
-2929851000006114,^ESCTAP292985,,APL - Antiphospholipid syndrome,26843008,1225129015,32
-5140941000006114,^ESCTPR514094,,Primary antiphospholipid syndrome,239892009,359450017,32
-5140971000006118,^ESCTSE514097,,Secondary antiphospholipid syndrome,239895006,359453015,32
-6670991000006115,^ESCTSY667099,,Systemic lupus erythematosus-associated antiphospholipid syndrome,402865003,1781955014,32
-7496411000006113,^ESCTCA749641,,Catastrophic antiphospholipid syndrome,609329007,2959303014,32
-8022611000006115,^ESCTAN802261,,Antiphospholipid syndrome in pregnancy,72161000119100,2990771013,32
+MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescriptionId,Release,EmisCodeCategoryId
+44918014,Antiphospholipid syndrome,N006,N006.00,26843008,44918014,,32
+2929831000006119,APS - Antiphospholipid syndrome,^ESCTAP292983,,26843008,1225127018,,32
+2929851000006114,APL - Antiphospholipid syndrome,^ESCTAP292985,,26843008,1225129015,,32
+5140941000006114,Primary antiphospholipid syndrome,^ESCTPR514094,,239892009,359450017,,31
+5140971000006118,Secondary antiphospholipid syndrome,^ESCTSE514097,,239895006,359453015,,31
+6670991000006115,Systemic lupus erythematosus-associated antiphospholipid syndrome,^ESCTSY667099,,402865003,1781955014,,31
+7496411000006113,Catastrophic antiphospholipid syndrome,^ESCTCA749641,,609329007,2959303014,,31
+8022611000006115,Antiphospholipid syndrome in pregnancy,^ESCTAN802261,,72161000119100,2990771013,,31
+2267501000000115,Lupus anticoagulant positive,43GE1,43GE100,878791000000101,2267501000000115,,33
+1858421000006115,Lupus anticoagulant positive,EMISNQLU11,,1858421000006104,1858421000006115,,33
+2929841000006112,Anticardiolipin syndrome,^ESCTAN292984,,26843008,1225128011,,32
+2805951000006118,Lupus anticoagulant disorder,^ESCTLU280595,,19267009,32499010,,31
+2805961000006116,Lupus anticoagulant inhibitor syndrome,^ESCTLU280596,,19267009,32500018,,31
+2805971000006111,SLE inhibitor syndrome,^ESCTSL280597,,19267009,32501019,,31
+5140951000006111,Primary antiphospholipid syndrome with organ/system involvement,^ESCTPR514095,,239893004,359451018,,31
+5140961000006113,Primary antiphospholipid syndrome with multisystem involvement,^ESCTPR514096,,239894005,359452013,,31
+5140981000006115,Secondary antiphospholipid syndrome with organ/system involvement,^ESCTSE514098,,239896007,359454014,,31
+5140991000006117,Secondary antiphospholipid syndrome with multisystem involvement,^ESCTSE514099,,239897003,359455010,,31
+7245461000006110,Thrombophilia due to antiphospholipid antibody,^ESCTTH724546,,441079006,2791060010,,31

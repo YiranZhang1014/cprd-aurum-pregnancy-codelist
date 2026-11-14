@@ -1,0 +1,81 @@
+ICD10,Description
+N18,Chronic kidney disease
+N18.1,"Chronic kidney disease, stage 1"
+N18.2,"Chronic kidney disease, stage 2"
+N18.3,"Chronic kidney disease, stage 3"
+N18.4,"Chronic kidney disease, stage 4"
+N18.5,"Chronic kidney disease, stage 5"
+N18.8,Other chronic renal failure
+N18.9,"Chronic kidney disease, unspecified"
+N03,Chronic nephritic syndrome
+N03.0,Chronic nephritic syndrome: minor glomerular abnormality
+N03.1,Chronic nephritic syndrome: focal and segmental glomerular lesions
+N03.2,Chronic nephritic syndrome: diffuse membranous glomerulonephritis
+N03.3,Chronic nephritic syndrome: diffuse mesangial proliferative glomerulonephritis
+N03.4,Chronic nephritic syndrome: diffuse endocapillary proliferative glomerulonephritis
+N03.5,Chronic nephritic syndrome: diffuse mesangiocapillary glomerulonephritis
+N03.6,Chronic nephritic syndrome: dense deposit disease
+N03.7,Chronic nephritic syndrome: diffuse crescentic glomerulonephritis
+N03.8,Chronic nephritic syndrome: other
+N03.9,Chronic nephritic syndrome: unspecified
+N04,Nephrotic syndrome
+N04.0,Nephrotic syndrome: minor glomerular abnormality
+N04.1,Nephrotic syndrome: focal and segmental glomerular lesions
+N04.2,Nephrotic syndrome: diffuse membranous glomerulonephritis
+N04.3,Nephrotic syndrome: diffuse mesangial proliferative glomerulonephritis
+N04.4,Nephrotic syndrome: diffuse endocapillary proliferative glomerulonephritis
+N04.5,Nephrotic syndrome: diffuse mesangiocapillary glomerulonephritis
+N04.6,Nephrotic syndrome: dense deposit disease
+N04.7,Nephrotic syndrome: diffuse crescentic glomerulonephritis
+N04.8,Nephrotic syndrome: other
+N04.9,Nephrotic syndrome: unspecified
+N05,Unspecified nephritic syndrome
+N05.0,Unspecified nephritic syndrome: minor glomerular abnormality
+N05.1,Unspecified nephritic syndrome: focal and segmental glomerular lesions
+N05.2,Unspecified nephritic syndrome: diffuse membranous glomerulonephritis
+N05.3,Unspecified nephritic syndrome: diffuse mesangial proliferative glomerulonephritis
+N05.4,Unspecified nephritic syndrome: diffuse endocapillary proliferative glomerulonephritis
+N05.5,Unspecified nephritic syndrome: diffuse mesangiocapillary glomerulonephritis
+N05.6,Unspecified nephritic syndrome: dense deposit disease
+N05.7,Unspecified nephritic syndrome: diffuse crescentic glomerulonephritis
+N05.8,Unspecified nephritic syndrome: other
+N05.9,Unspecified nephritic syndrome: unspecified
+N07,"Hereditary nephropathy, not elsewhere classified"
+N08,Glomerular disorders in diseases classified elsewhere
+N08.3,Glomerular disorders in diabetes mellitus
+N08.5,Glomerular disorders in systemic connective tissue disorders
+N11,Chronic tubulo-interstitial nephritis
+N11.0,Nonobstructive reflux-associated chronic pyelonephritis
+N11.1,Chronic obstructive pyelonephritis
+N11.8,Other chronic tubulo-interstitial nephritis
+N11.9,"Chronic tubulo-interstitial nephritis, unspecified"
+I12,Hypertensive renal disease
+I12.0,Hypertensive renal disease with renal failure
+I12.9,Hypertensive renal disease without renal failure
+I13,Hypertensive heart and renal disease
+I13.0,Hypertensive heart and renal disease with (congestive) heart failure
+I13.1,Hypertensive heart and renal disease with renal failure
+I13.2,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure
+I13.9,"Hypertensive heart and renal disease, unspecified"
+O10.2,"Pre-existing hypertensive renal disease complicating pregnancy, childbirth and the puerperium"
+O10.3,"Pre-existing hypertensive heart and renal disease complicating pregnancy, childbirth and the puerperium"
+E10.2,"Insulin-dependent diabetes mellitus, with renal complications"
+E11.2,"Non-insulin-dependent diabetes mellitus, with renal complications"
+E13.2,"Other specified diabetes mellitus, with renal complications"
+E14.2,"Unspecified diabetes mellitus, with renal complications"
+M32.1,Systemic lupus erythematosus with organ or system involvement
+Q60,Renal agenesis and other reduction defects of kidney
+Q61,Cystic kidney disease
+Q61.0,Congenital single renal cyst
+Q61.1,"Polycystic kidney, infantile type"
+Q61.2,"Polycystic kidney, adult type"
+Q61.3,"Polycystic kidney, unspecified"
+Q61.4,Renal dysplasia
+Q61.5,Medullary cystic kidney
+Q61.8,Other cystic kidney diseases
+Q61.9,"Cystic kidney disease, unspecified"
+Z94.0,Kidney transplant status
+Z99.2,Dependence on renal dialysis
+Z49.0,Preparatory care for dialysis
+Z49.1,Extracorporeal dialysis
+Z49.2,Other dialysis

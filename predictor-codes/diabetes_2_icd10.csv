@@ -1,0 +1,13 @@
+ICD10,Description
+E11,Non-insulin-dependent diabetes mellitus
+E11.0,"Non-insulin-dependent diabetes mellitus, with coma"
+E11.1,"Non-insulin-dependent diabetes mellitus, with ketoacidosis"
+E11.2,"Non-insulin-dependent diabetes mellitus, with renal complications"
+E11.3,"Non-insulin-dependent diabetes mellitus, with ophthalmic complications"
+E11.4,"Non-insulin-dependent diabetes mellitus, with neurological complications"
+E11.5,"Non-insulin-dependent diabetes mellitus, with peripheral circulatory complications"
+E11.6,"Non-insulin-dependent diabetes mellitus, with other specified complications"
+E11.7,"Non-insulin-dependent diabetes mellitus, with multiple complications"
+E11.8,"Non-insulin-dependent diabetes mellitus, with unspecified complications"
+E11.9,"Non-insulin-dependent diabetes mellitus, without complications"
+O24.1,"Pre-existing diabetes mellitus, type 2, in pregnancy"

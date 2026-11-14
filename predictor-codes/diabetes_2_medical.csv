@@ -1,277 +1,378 @@
-MedCodeId,OriginalReadCode,CleansedReadCode,Term,SnomedCTConceptId,SnomedCTDescriptionId,Release,EmisCodeCategoryId
-73466011,C1001-2,C100112,Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-197761014,C10F,C10F.00,Type 2 diabetes mellitus,44054006,197761014,,32
-292576013,C10F3-1,C10F311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-292577016,C10F3,C10F300,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-292579018,C10F4,C10F400,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-292581016,C10F4-1,C10F411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-292582011,C10F5-1,C10F511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-292583018,C10F5,C10F500,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-292589019,C10F7-1,C10F711,Type II diabetes mellitus - poor control,443694000,2921019012,,32
-292590011,C10F7,C10F700,Type II diabetes mellitus poorly controlled,443694000,2921019012,,32
-356085010,C10D-1,C10D.11,Maturity onset diabetes in youth type 2,237604008,356085010,,32
-457329019,C10F9,C10F900,Type 2 diabetes mellitus without complication,313436004,457329019,,32
-457330012,C10F9-1,C10F911,Type II diabetes mellitus without complication,313436004,457330012,,32
-459167016,C10FD,C10FD00,Type 2 diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-459169018,C10FD-1,C10FD11,Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II,719216001,3316336015,,32
-459306016,C10FF-1,C10FF11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-459308015,C10FF,C10FF00,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-459309011,C109G,C109G00,Non-insulin dependent diabetes mellitus with arthropathy,314903002,459309011,,32
-459310018,C10FG,C10FG00,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-459311019,C10FG-1,C10FG11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-459312014,C10FH-1,C10FH11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-459313016,C10FH,C10FH00,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-493773010,C109-1,C109.11,NIDDM - Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-493774016,C10F-1,C10F.11,Type II diabetes mellitus,44054006,493774016,,32
-1223147012,C10FJ-1,C10FJ11,Insulin treated Type II diabetes mellitus,237599002,1223147012,,32
-1223148019,C109J-1,C109J11,Insulin treated non-insulin dependent diabetes mellitus,237599002,1223148019,,32
-84471000006119,C109-2,C109.12,Type 2 diabetes mellitus,44054006,197761014,,32
-84481000006116,C1097-2,C109712,Type 2 diabetes mellitus - poor control,443694000,2921019012,,32
-84491000006118,C109G-2,C109G12,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-84501000006114,C109E-2,C109E12,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-84511000006112,C1095-2,C109512,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-84521000006116,C109D-2,C109D12,Type 2 diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-84531000006118,C109A-2,C109A12,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-84541000006111,C1093-2,C109312,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-84551000006113,C109C-2,C109C12,Type 2 diabetes mellitus with nephropathy,420279001,3035432019,,32
-84561000006110,C1092-2,C109212,Type 2 diabetes mellitus with neurological complications,421326000,3695406015,,32
-84571000006115,C109H-2,C109H12,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-84581000006117,C1091-2,C109112,Type 2 diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-84591000006119,C109F-2,C109F12,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-84601000006110,C109B-2,C109B12,Type 2 diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84611000006113,C1090-2,C109012,Type 2 diabetes mellitus with renal complications,420279001,2618208012,,32
-84621000006117,C1096-2,C109612,Type 2 diabetes mellitus with retinopathy,422034002,3699410014,,32
-84631000006119,C1094-2,C109412,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-84641000006112,C1099-2,C109912,Type 2 diabetes mellitus without complication,313436004,457329019,,32
-84841000006113,C109-3,C109.13,Type II diabetes mellitus,44054006,493774016,,32
-84851000006110,C1097-1,C109711,Type II diabetes mellitus - poor control,443694000,2921019012,,32
-84861000006112,C109G-1,C109G11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-84871000006117,C109E-1,C109E11,Cataract due to diabetes mellitus type 2,420756003,3688522015,,32
-84881000006119,C1095-1,C109511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-84891000006116,C109D-1,C109D11,Type II diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-84901000006117,C109A-1,C109A11,Mononeuropathy with type 2 diabetes mellitus,420436000,3697667019,,32
-84911000006119,C1093-1,C109311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-84921000006110,C109C-1,C109C11,Renal disorder due to type 2 diabetes mellitus,420279001,3013392012,,32
-84931000006113,C1092-1,C109211,Neurological disorder with diabetes type 2,421326000,3695406015,,32
-84941000006115,C109H-1,C109H11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-84951000006118,C1091-1,C109111,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-84961000006116,C109F-1,C109F11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-84971000006111,C109B-1,C109B11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84981000006114,C1090-1,C109011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-84991000006112,C1096-1,C109611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-85001000006117,C1094-1,C109411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-85011000006119,C1099-1,C109911,Type II diabetes mellitus without complication,313436004,457330012,,32
-280511000006113,C109D,C109D00,Non-insulin dependent diabetes mellitus with hypoglyca coma,719216001,3316336015,,32
-280521000006117,C109A,C109A00,Non-insulin dependent diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-280531000006119,C109C,C109C00,Non-insulin dependent diabetes mellitus with nephropathy,420279001,3035432019,,32
-280541000006112,C109B,C109B00,Non-insulin dependent diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-280571000006116,C109,C109.00,Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-281171000006119,C1097,C109700,Type II diabetes mellitus uncontrolled,443694000,2842387018,,32
-281181000006116,C109H,C109H00,Non-insulin dependent diabetes mellitus with neuropathic arthropathy,314904008,459314010,,32
-281211000006117,C1095,C109500,Gangrene associated with type 2 diabetes mellitus,421631007,2967779019,,32
-299621000000117,C10FR,C10FR00,Gastroparesis with type 2 diabetes mellitus,713703005,3698412014,,32
-616501000006112,C10z1,C10z100,Disorder due to type 2 diabetes mellitus,422014003,3013072014,,32
-674961000006118,C1074,C107400,Peripheral circulatory disorder associated with type 2 diabetes mellitus,422166005,2623039019,,32
-840951000006119,C109J,C109J00,Insulin treated Type 2 diabetes mellitus,237599002,2967820013,,32
-840971000006112,C10D,C10D.00,Diabetes mellitus autosomal dominant type II,237604008,356082013,,32
-841351000006110,C109J-2,C109J12,Insulin treated Type II diabetes mellitus,237599002,1223147012,,32
-914031000006118,C10F0,C10F000,Renal disorder associated with type II diabetes mellitus,420279001,2618208012,,32
-914041000006111,C10F0-1,C10F011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-914051000006113,C10F1,C10F100,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-914061000006110,C10F1-1,C10F111,Type II diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-914071000006115,C10F2,C10F200,Neurologic disorder associated with type 2 diabetes mellitus,421326000,3695406015,,32
-914081000006117,C10F2-1,C10F211,Type II diabetes mellitus with neurological complications,421326000,3695406015,,32
-914151000006112,C10F6,C10F600,Retinopathy with type 2 diabetes mellitus,422034002,3699410014,,32
-914161000006114,C10F6-1,C10F611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-914221000006113,C10FA,C10FA00,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-914231000006111,C10FA-1,C10FA11,Type II diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-914241000006118,C10FB,C10FB00,Polyneuropathy due to type 2 diabetes mellitus,713706002,3297353013,,32
-914251000006116,C10FB-1,C10FB11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-914261000006119,C10FC,C10FC00,Diabetes type 2 with nephropathy,420279001,3035432019,,32
-914271000006114,C10FC-1,C10FC11,Type II diabetes mellitus with nephropathy,420279001,3013392012,,32
-914301000006111,C10FE,C10FE00,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-914311000006114,C10FE-1,C10FE11,Type II diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-914391000006116,C10FJ,C10FJ00,Insulin treated Type 2 diabetes mellitus,237599002,2967820013,,32
-928541000006117,C10FL,C10FL00,Persistent proteinuria associated with type 2 diabetes mellitus,421986006,2967751013,,32
-928551000006115,C10FL-1,C10FL11,Type II diabetes mellitus with persistent proteinuria,421986006,2967751013,,32
-928561000006118,C10FM,C10FM00,Persistent microalbuminuria associated with type 2 diabetes mellitus,420715001,2967769016,,32
-928571000006113,C10FM-1,C10FM11,Type II diabetes mellitus with persistent microalbuminuria,420715001,2967769016,,32
-928581000006111,C10FN,C10FN00,Ketoacidosis in type 2 diabetes mellitus,421750000,2967754017,,32
-928591000006114,C10FN-1,C10FN11,Type II diabetes mellitus with ketoacidosis,421750000,2967754017,,32
-928601000006118,C10FP,C10FP00,Ketoacidotic coma in type 2 diabetes mellitus,421847006,2618218019,,32
-928611000006115,C10FP-1,C10FP11,Ketoacidotic coma in type II diabetes mellitus,421847006,2618218019,,32
-938321000006116,C10FQ,C10FQ00,Exudative maculopathy associated with type 2 diabetes mellitus,421779007,2618237011,,32
-292576013,C10F3-1,C10F311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-292577016,C10F3,C10F300,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-292579018,C10F4,C10F400,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-292581016,C10F4-1,C10F411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-292582011,C10F5-1,C10F511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-292583018,C10F5,C10F500,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-459306016,C10FF-1,C10FF11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-459308015,C10FF,C10FF00,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-459309011,C109G,C109G00,Non-insulin dependent diabetes mellitus with arthropathy,314903002,459309011,,32
-459310018,C10FG,C10FG00,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-459311019,C10FG-1,C10FG11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-459312014,C10FH-1,C10FH11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-459313016,C10FH,C10FH00,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-84491000006118,C109G-2,C109G12,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-84501000006114,C109E-2,C109E12,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-84511000006112,C1095-2,C109512,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-84531000006118,C109A-2,C109A12,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-84541000006111,C1093-2,C109312,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-84551000006113,C109C-2,C109C12,Type 2 diabetes mellitus with nephropathy,420279001,3035432019,,32
-84561000006110,C1092-2,C109212,Type 2 diabetes mellitus with neurological complications,421326000,3695406015,,32
-84571000006115,C109H-2,C109H12,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-84581000006117,C1091-2,C109112,Type 2 diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-84591000006119,C109F-2,C109F12,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-84601000006110,C109B-2,C109B12,Type 2 diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84611000006113,C1090-2,C109012,Type 2 diabetes mellitus with renal complications,420279001,2618208012,,32
-84621000006117,C1096-2,C109612,Type 2 diabetes mellitus with retinopathy,422034002,3699410014,,32
-84631000006119,C1094-2,C109412,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-84861000006112,C109G-1,C109G11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-84871000006117,C109E-1,C109E11,Cataract due to diabetes mellitus type 2,420756003,3688522015,,32
-84881000006119,C1095-1,C109511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-84901000006117,C109A-1,C109A11,Mononeuropathy with type 2 diabetes mellitus,420436000,3697667019,,32
-84911000006119,C1093-1,C109311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-84921000006110,C109C-1,C109C11,Renal disorder due to type 2 diabetes mellitus,420279001,3013392012,,32
-84931000006113,C1092-1,C109211,Neurological disorder with diabetes type 2,421326000,3695406015,,32
-84941000006115,C109H-1,C109H11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-84951000006118,C1091-1,C109111,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-84961000006116,C109F-1,C109F11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-84971000006111,C109B-1,C109B11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84981000006114,C1090-1,C109011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-84991000006112,C1096-1,C109611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-85001000006117,C1094-1,C109411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-280521000006117,C109A,C109A00,Non-insulin dependent diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-280531000006119,C109C,C109C00,Non-insulin dependent diabetes mellitus with nephropathy,420279001,3035432019,,32
-280541000006112,C109B,C109B00,Non-insulin dependent diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-281181000006116,C109H,C109H00,Non-insulin dependent diabetes mellitus with neuropathic arthropathy,314904008,459314010,,32
-281211000006117,C1095,C109500,Gangrene associated with type 2 diabetes mellitus,421631007,2967779019,,32
-299621000000117,C10FR,C10FR00,Gastroparesis with type 2 diabetes mellitus,713703005,3698412014,,32
-616501000006112,C10z1,C10z100,Disorder due to type 2 diabetes mellitus,422014003,3013072014,,32
-674961000006118,C1074,C107400,Peripheral circulatory disorder associated with type 2 diabetes mellitus,422166005,2623039019,,32
-914031000006118,C10F0,C10F000,Renal disorder associated with type II diabetes mellitus,420279001,2618208012,,32
-914041000006111,C10F0-1,C10F011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-914051000006113,C10F1,C10F100,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-914061000006110,C10F1-1,C10F111,Type II diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-914071000006115,C10F2,C10F200,Neurologic disorder associated with type 2 diabetes mellitus,421326000,3695406015,,32
-914081000006117,C10F2-1,C10F211,Type II diabetes mellitus with neurological complications,421326000,3695406015,,32
-914151000006112,C10F6,C10F600,Retinopathy with type 2 diabetes mellitus,422034002,3699410014,,32
-914161000006114,C10F6-1,C10F611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-914221000006113,C10FA,C10FA00,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-914231000006111,C10FA-1,C10FA11,Type II diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-914241000006118,C10FB,C10FB00,Polyneuropathy due to type 2 diabetes mellitus,713706002,3297353013,,32
-914251000006116,C10FB-1,C10FB11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-914261000006119,C10FC,C10FC00,Diabetes type 2 with nephropathy,420279001,3035432019,,32
-914271000006114,C10FC-1,C10FC11,Type II diabetes mellitus with nephropathy,420279001,3013392012,,32
-914301000006111,C10FE,C10FE00,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-914311000006114,C10FE-1,C10FE11,Type II diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-928541000006117,C10FL,C10FL00,Persistent proteinuria associated with type 2 diabetes mellitus,421986006,2967751013,,32
-928551000006115,C10FL-1,C10FL11,Type II diabetes mellitus with persistent proteinuria,421986006,2967751013,,32
-928561000006118,C10FM,C10FM00,Persistent microalbuminuria associated with type 2 diabetes mellitus,420715001,2967769016,,32
-928571000006113,C10FM-1,C10FM11,Type II diabetes mellitus with persistent microalbuminuria,420715001,2967769016,,32
-938321000006116,C10FQ,C10FQ00,Exudative maculopathy associated with type 2 diabetes mellitus,421779007,2618237011,,32
-73466011,C1001-2,C100112,Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-197761014,C10F,C10F.00,Type 2 diabetes mellitus,44054006,197761014,,32
-292576013,C10F3-1,C10F311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-292577016,C10F3,C10F300,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-292579018,C10F4,C10F400,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-292581016,C10F4-1,C10F411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-292582011,C10F5-1,C10F511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-292583018,C10F5,C10F500,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-292589019,C10F7-1,C10F711,Type II diabetes mellitus - poor control,443694000,2921019012,,32
-292590011,C10F7,C10F700,Type II diabetes mellitus poorly controlled,443694000,2921019012,,32
-356085010,C10D-1,C10D.11,Maturity onset diabetes in youth type 2,237604008,356085010,,32
-457329019,C10F9,C10F900,Type 2 diabetes mellitus without complication,313436004,457329019,,32
-457330012,C10F9-1,C10F911,Type II diabetes mellitus without complication,313436004,457330012,,32
-459167016,C10FD,C10FD00,Type 2 diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-459169018,C10FD-1,C10FD11,Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II,719216001,3316336015,,32
-459306016,C10FF-1,C10FF11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-459308015,C10FF,C10FF00,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-459309011,C109G,C109G00,Non-insulin dependent diabetes mellitus with arthropathy,314903002,459309011,,32
-459310018,C10FG,C10FG00,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-459311019,C10FG-1,C10FG11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-459312014,C10FH-1,C10FH11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-459313016,C10FH,C10FH00,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-493773010,C109-1,C109.11,NIDDM - Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-493774016,C10F-1,C10F.11,Type II diabetes mellitus,44054006,493774016,,32
-1223147012,C10FJ-1,C10FJ11,Insulin treated Type II diabetes mellitus,237599002,1223147012,,32
-1223148019,C109J-1,C109J11,Insulin treated non-insulin dependent diabetes mellitus,237599002,1223148019,,32
-1488898011,C10FK,C10FK00,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,395204000,1488898011,,32
-84471000006119,C109-2,C109.12,Type 2 diabetes mellitus,44054006,197761014,,32
-84481000006116,C1097-2,C109712,Type 2 diabetes mellitus - poor control,443694000,2921019012,,32
-84491000006118,C109G-2,C109G12,Type 2 diabetes mellitus with arthropathy,314903002,459310018,,32
-84501000006114,C109E-2,C109E12,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-84511000006112,C1095-2,C109512,Type 2 diabetes mellitus with gangrene,421631007,2618206011,,32
-84521000006116,C109D-2,C109D12,Type 2 diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-84531000006118,C109A-2,C109A12,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-84541000006111,C1093-2,C109312,Type 2 diabetes mellitus with multiple complications,190388001,292577016,,32
-84551000006113,C109C-2,C109C12,Type 2 diabetes mellitus with nephropathy,420279001,3035432019,,32
-84561000006110,C1092-2,C109212,Type 2 diabetes mellitus with neurological complications,421326000,3695406015,,32
-84571000006115,C109H-2,C109H12,Type 2 diabetes mellitus with neuropathic arthropathy,314904008,459313016,,32
-84581000006117,C1091-2,C109112,Type 2 diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-84591000006119,C109F-2,C109F12,Type 2 diabetes mellitus with peripheral angiopathy,314902007,459308015,,32
-84601000006110,C109B-2,C109B12,Type 2 diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84611000006113,C1090-2,C109012,Type 2 diabetes mellitus with renal complications,420279001,2618208012,,32
-84621000006117,C1096-2,C109612,Type 2 diabetes mellitus with retinopathy,422034002,3699410014,,32
-84631000006119,C1094-2,C109412,Type 2 diabetes mellitus with ulcer,190389009,292579018,,32
-84641000006112,C1099-2,C109912,Type 2 diabetes mellitus without complication,313436004,457329019,,32
-84841000006113,C109-3,C109.13,Type II diabetes mellitus,44054006,493774016,,32
-84851000006110,C1097-1,C109711,Type II diabetes mellitus - poor control,443694000,2921019012,,32
-84861000006112,C109G-1,C109G11,Type II diabetes mellitus with arthropathy,314903002,459311019,,32
-84871000006117,C109E-1,C109E11,Cataract due to diabetes mellitus type 2,420756003,3688522015,,32
-84881000006119,C1095-1,C109511,Type II diabetes mellitus with gangrene,421631007,2618206011,,32
-84891000006116,C109D-1,C109D11,Type II diabetes mellitus with hypoglycaemic coma,719216001,3316336015,,32
-84901000006117,C109A-1,C109A11,Mononeuropathy with type 2 diabetes mellitus,420436000,3697667019,,32
-84911000006119,C1093-1,C109311,Type II diabetes mellitus with multiple complications,190388001,292576013,,32
-84921000006110,C109C-1,C109C11,Renal disorder due to type 2 diabetes mellitus,420279001,3013392012,,32
-84931000006113,C1092-1,C109211,Neurological disorder with diabetes type 2,421326000,3695406015,,32
-84941000006115,C109H-1,C109H11,Type II diabetes mellitus with neuropathic arthropathy,314904008,459312014,,32
-84951000006118,C1091-1,C109111,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-84961000006116,C109F-1,C109F11,Type II diabetes mellitus with peripheral angiopathy,314902007,459306016,,32
-84971000006111,C109B-1,C109B11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-84981000006114,C1090-1,C109011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-84991000006112,C1096-1,C109611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-85001000006117,C1094-1,C109411,Type II diabetes mellitus with ulcer,190389009,292581016,,32
-85011000006119,C1099-1,C109911,Type II diabetes mellitus without complication,313436004,457330012,,32
-280511000006113,C109D,C109D00,Non-insulin dependent diabetes mellitus with hypoglyca coma,719216001,3316336015,,32
-280521000006117,C109A,C109A00,Non-insulin dependent diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-280531000006119,C109C,C109C00,Non-insulin dependent diabetes mellitus with nephropathy,420279001,3035432019,,32
-280541000006112,C109B,C109B00,Non-insulin dependent diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-280571000006116,C109,C109.00,Non-insulin dependent diabetes mellitus,44054006,493773010,,32
-281171000006119,C1097,C109700,Type II diabetes mellitus uncontrolled,443694000,2842387018,,32
-281181000006116,C109H,C109H00,Non-insulin dependent diabetes mellitus with neuropathic arthropathy,314904008,459314010,,32
-281211000006117,C1095,C109500,Gangrene associated with type 2 diabetes mellitus,421631007,2967779019,,32
-299621000000117,C10FR,C10FR00,Gastroparesis with type 2 diabetes mellitus,713703005,3698412014,,32
-616501000006112,C10z1,C10z100,Disorder due to type 2 diabetes mellitus,422014003,3013072014,,32
-674961000006118,C1074,C107400,Peripheral circulatory disorder associated with type 2 diabetes mellitus,422166005,2623039019,,32
-840951000006119,C109J,C109J00,Insulin treated Type 2 diabetes mellitus,237599002,2967820013,,32
-840971000006112,C10D,C10D.00,Diabetes mellitus autosomal dominant type II,237604008,356082013,,32
-841351000006110,C109J-2,C109J12,Insulin treated Type II diabetes mellitus,237599002,1223147012,,32
-850691000006118,C109K,C109K00,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,395204000,1488898011,,32
-914031000006118,C10F0,C10F000,Renal disorder associated with type II diabetes mellitus,420279001,2618208012,,32
-914041000006111,C10F0-1,C10F011,Type II diabetes mellitus with renal complications,420279001,3013392012,,32
-914051000006113,C10F1,C10F100,Disorder of eye with type 2 diabetes mellitus,422099009,3698440016,,32
-914061000006110,C10F1-1,C10F111,Type II diabetes mellitus with ophthalmic complications,422099009,3698440016,,32
-914071000006115,C10F2,C10F200,Neurologic disorder associated with type 2 diabetes mellitus,421326000,3695406015,,32
-914081000006117,C10F2-1,C10F211,Type II diabetes mellitus with neurological complications,421326000,3695406015,,32
-914151000006112,C10F6,C10F600,Retinopathy with type 2 diabetes mellitus,422034002,3699410014,,32
-914161000006114,C10F6-1,C10F611,Type II diabetes mellitus with retinopathy,422034002,3699410014,,32
-914221000006113,C10FA,C10FA00,Type 2 diabetes mellitus with mononeuropathy,420436000,2618201018,,32
-914231000006111,C10FA-1,C10FA11,Type II diabetes mellitus with mononeuropathy,420436000,3697667019,,32
-914241000006118,C10FB,C10FB00,Polyneuropathy due to type 2 diabetes mellitus,713706002,3297353013,,32
-914251000006116,C10FB-1,C10FB11,Type II diabetes mellitus with polyneuropathy,713706002,3297353013,,32
-914261000006119,C10FC,C10FC00,Diabetes type 2 with nephropathy,420279001,3035432019,,32
-914271000006114,C10FC-1,C10FC11,Type II diabetes mellitus with nephropathy,420279001,3013392012,,32
-914301000006111,C10FE,C10FE00,Type 2 diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-914311000006114,C10FE-1,C10FE11,Type II diabetes mellitus with diabetic cataract,420756003,3688522015,,32
-914391000006116,C10FJ,C10FJ00,Insulin treated Type 2 diabetes mellitus,237599002,2967820013,,32
-928541000006117,C10FL,C10FL00,Persistent proteinuria associated with type 2 diabetes mellitus,421986006,2967751013,,32
-928551000006115,C10FL-1,C10FL11,Type II diabetes mellitus with persistent proteinuria,421986006,2967751013,,32
-928561000006118,C10FM,C10FM00,Persistent microalbuminuria associated with type 2 diabetes mellitus,420715001,2967769016,,32
-928571000006113,C10FM-1,C10FM11,Type II diabetes mellitus with persistent microalbuminuria,420715001,2967769016,,32
-928581000006111,C10FN,C10FN00,Ketoacidosis in type 2 diabetes mellitus,421750000,2967754017,,32
-928591000006114,C10FN-1,C10FN11,Type II diabetes mellitus with ketoacidosis,421750000,2967754017,,32
-928601000006118,C10FP,C10FP00,Ketoacidotic coma in type 2 diabetes mellitus,421847006,2618218019,,32
-928611000006115,C10FP-1,C10FP11,Ketoacidotic coma in type II diabetes mellitus,421847006,2618218019,,32
-938321000006116,C10FQ,C10FQ00,Exudative maculopathy associated with type 2 diabetes mellitus,421779007,2618237011,,32
+MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescriptionId,Release,EmisCodeCategoryId
+73466011,Non-insulin dependent diabetes mellitus,C1001-2,C100112,44054006,493773010,,32
+197761014,Type 2 diabetes mellitus,C10F,C10F.00,44054006,197761014,,32
+292576013,Type II diabetes mellitus with multiple complications,C10F3-1,C10F311,190388001,292576013,,32
+292577016,Type 2 diabetes mellitus with multiple complications,C10F3,C10F300,190388001,292577016,,32
+292579018,Type 2 diabetes mellitus with ulcer,C10F4,C10F400,190389009,292579018,,32
+292581016,Type II diabetes mellitus with ulcer,C10F4-1,C10F411,190389009,292581016,,32
+292582011,Type II diabetes mellitus with gangrene,C10F5-1,C10F511,421631007,2618206011,,32
+292583018,Type 2 diabetes mellitus with gangrene,C10F5,C10F500,421631007,2618206011,,32
+292589019,Type II diabetes mellitus - poor control,C10F7-1,C10F711,443694000,2921019012,,32
+292590011,Type II diabetes mellitus poorly controlled,C10F7,C10F700,443694000,2921019012,,32
+356085010,Maturity onset diabetes in youth type 2,C10D-1,C10D.11,237604008,356085010,,32
+457329019,Type 2 diabetes mellitus without complication,C10F9,C10F900,313436004,457329019,,32
+457330012,Type II diabetes mellitus without complication,C10F9-1,C10F911,313436004,457330012,,32
+459167016,Type 2 diabetes mellitus with hypoglycaemic coma,C10FD,C10FD00,719216001,3316336015,,32
+459169018,Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II,C10FD-1,C10FD11,719216001,3316336015,,32
+459306016,Type II diabetes mellitus with peripheral angiopathy,C10FF-1,C10FF11,314902007,459306016,,32
+459308015,Type 2 diabetes mellitus with peripheral angiopathy,C10FF,C10FF00,314902007,459308015,,32
+459309011,Non-insulin dependent diabetes mellitus with arthropathy,C109G,C109G00,314903002,459309011,,32
+459310018,Type 2 diabetes mellitus with arthropathy,C10FG,C10FG00,314903002,459310018,,32
+459311019,Type II diabetes mellitus with arthropathy,C10FG-1,C10FG11,314903002,459311019,,32
+459312014,Type II diabetes mellitus with neuropathic arthropathy,C10FH-1,C10FH11,314904008,459312014,,32
+459313016,Type 2 diabetes mellitus with neuropathic arthropathy,C10FH,C10FH00,314904008,459313016,,32
+493773010,NIDDM - Non-insulin dependent diabetes mellitus,C109-1,C109.11,44054006,493773010,,32
+493774016,Type II diabetes mellitus,C10F-1,C10F.11,44054006,493774016,,32
+1223147012,Insulin treated Type II diabetes mellitus,C10FJ-1,C10FJ11,237599002,1223147012,,32
+1223148019,Insulin treated non-insulin dependent diabetes mellitus,C109J-1,C109J11,237599002,1223148019,,32
+84471000006119,Type 2 diabetes mellitus,C109-2,C109.12,44054006,197761014,,32
+84481000006116,Type 2 diabetes mellitus - poor control,C1097-2,C109712,443694000,2921019012,,32
+84491000006118,Type 2 diabetes mellitus with arthropathy,C109G-2,C109G12,314903002,459310018,,32
+84501000006114,Type 2 diabetes mellitus with diabetic cataract,C109E-2,C109E12,420756003,3688522015,,32
+84511000006112,Type 2 diabetes mellitus with gangrene,C1095-2,C109512,421631007,2618206011,,32
+84521000006116,Type 2 diabetes mellitus with hypoglycaemic coma,C109D-2,C109D12,719216001,3316336015,,32
+84531000006118,Type 2 diabetes mellitus with mononeuropathy,C109A-2,C109A12,420436000,2618201018,,32
+84541000006111,Type 2 diabetes mellitus with multiple complications,C1093-2,C109312,190388001,292577016,,32
+84551000006113,Type 2 diabetes mellitus with nephropathy,C109C-2,C109C12,420279001,3035432019,,32
+84561000006110,Type 2 diabetes mellitus with neurological complications,C1092-2,C109212,421326000,3695406015,,32
+84571000006115,Type 2 diabetes mellitus with neuropathic arthropathy,C109H-2,C109H12,314904008,459313016,,32
+84581000006117,Type 2 diabetes mellitus with ophthalmic complications,C1091-2,C109112,422099009,3698440016,,32
+84591000006119,Type 2 diabetes mellitus with peripheral angiopathy,C109F-2,C109F12,314902007,459308015,,32
+84601000006110,Type 2 diabetes mellitus with polyneuropathy,C109B-2,C109B12,713706002,3297353013,,32
+84611000006113,Type 2 diabetes mellitus with renal complications,C1090-2,C109012,420279001,2618208012,,32
+84621000006117,Type 2 diabetes mellitus with retinopathy,C1096-2,C109612,422034002,3699410014,,32
+84631000006119,Type 2 diabetes mellitus with ulcer,C1094-2,C109412,190389009,292579018,,32
+84641000006112,Type 2 diabetes mellitus without complication,C1099-2,C109912,313436004,457329019,,32
+84841000006113,Type II diabetes mellitus,C109-3,C109.13,44054006,493774016,,32
+84851000006110,Type II diabetes mellitus - poor control,C1097-1,C109711,443694000,2921019012,,32
+84861000006112,Type II diabetes mellitus with arthropathy,C109G-1,C109G11,314903002,459311019,,32
+84871000006117,Cataract due to diabetes mellitus type 2,C109E-1,C109E11,420756003,3688522015,,32
+84881000006119,Type II diabetes mellitus with gangrene,C1095-1,C109511,421631007,2618206011,,32
+84891000006116,Type II diabetes mellitus with hypoglycaemic coma,C109D-1,C109D11,719216001,3316336015,,32
+84901000006117,Mononeuropathy with type 2 diabetes mellitus,C109A-1,C109A11,420436000,3697667019,,32
+84911000006119,Type II diabetes mellitus with multiple complications,C1093-1,C109311,190388001,292576013,,32
+84921000006110,Renal disorder due to type 2 diabetes mellitus,C109C-1,C109C11,420279001,3013392012,,32
+84931000006113,Neurological disorder with diabetes type 2,C1092-1,C109211,421326000,3695406015,,32
+84941000006115,Type II diabetes mellitus with neuropathic arthropathy,C109H-1,C109H11,314904008,459312014,,32
+84951000006118,Disorder of eye with type 2 diabetes mellitus,C1091-1,C109111,422099009,3698440016,,32
+84961000006116,Type II diabetes mellitus with peripheral angiopathy,C109F-1,C109F11,314902007,459306016,,32
+84971000006111,Type II diabetes mellitus with polyneuropathy,C109B-1,C109B11,713706002,3297353013,,32
+84981000006114,Type II diabetes mellitus with renal complications,C1090-1,C109011,420279001,3013392012,,32
+84991000006112,Type II diabetes mellitus with retinopathy,C1096-1,C109611,422034002,3699410014,,32
+85001000006117,Type II diabetes mellitus with ulcer,C1094-1,C109411,190389009,292581016,,32
+85011000006119,Type II diabetes mellitus without complication,C1099-1,C109911,313436004,457330012,,32
+280511000006113,Non-insulin dependent diabetes mellitus with hypoglyca coma,C109D,C109D00,719216001,3316336015,,32
+280521000006117,Non-insulin dependent diabetes mellitus with mononeuropathy,C109A,C109A00,420436000,3697667019,,32
+280531000006119,Non-insulin dependent diabetes mellitus with nephropathy,C109C,C109C00,420279001,3035432019,,32
+280541000006112,Non-insulin dependent diabetes mellitus with polyneuropathy,C109B,C109B00,713706002,3297353013,,32
+280571000006116,Non-insulin dependent diabetes mellitus,C109,C109.00,44054006,493773010,,32
+281171000006119,Type II diabetes mellitus uncontrolled,C1097,C109700,443694000,2842387018,,32
+281181000006116,Non-insulin dependent diabetes mellitus with neuropathic arthropathy,C109H,C109H00,314904008,459314010,,32
+281211000006117,Gangrene associated with type 2 diabetes mellitus,C1095,C109500,421631007,2967779019,,32
+299621000000117,Gastroparesis with type 2 diabetes mellitus,C10FR,C10FR00,713703005,3698412014,,32
+616501000006112,Disorder due to type 2 diabetes mellitus,C10z1,C10z100,422014003,3013072014,,32
+674961000006118,Peripheral circulatory disorder associated with type 2 diabetes mellitus,C1074,C107400,422166005,2623039019,,32
+840951000006119,Insulin treated Type 2 diabetes mellitus,C109J,C109J00,237599002,2967820013,,32
+840971000006112,Diabetes mellitus autosomal dominant type II,C10D,C10D.00,237604008,356082013,,32
+841351000006110,Insulin treated Type II diabetes mellitus,C109J-2,C109J12,237599002,1223147012,,32
+914031000006118,Renal disorder associated with type II diabetes mellitus,C10F0,C10F000,420279001,2618208012,,32
+914041000006111,Type II diabetes mellitus with renal complications,C10F0-1,C10F011,420279001,3013392012,,32
+914051000006113,Disorder of eye with type 2 diabetes mellitus,C10F1,C10F100,422099009,3698440016,,32
+914061000006110,Type II diabetes mellitus with ophthalmic complications,C10F1-1,C10F111,422099009,3698440016,,32
+914071000006115,Neurologic disorder associated with type 2 diabetes mellitus,C10F2,C10F200,421326000,3695406015,,32
+914081000006117,Type II diabetes mellitus with neurological complications,C10F2-1,C10F211,421326000,3695406015,,32
+914151000006112,Retinopathy with type 2 diabetes mellitus,C10F6,C10F600,422034002,3699410014,,32
+914161000006114,Type II diabetes mellitus with retinopathy,C10F6-1,C10F611,422034002,3699410014,,32
+914221000006113,Type 2 diabetes mellitus with mononeuropathy,C10FA,C10FA00,420436000,2618201018,,32
+914231000006111,Type II diabetes mellitus with mononeuropathy,C10FA-1,C10FA11,420436000,3697667019,,32
+914241000006118,Polyneuropathy due to type 2 diabetes mellitus,C10FB,C10FB00,713706002,3297353013,,32
+914251000006116,Type II diabetes mellitus with polyneuropathy,C10FB-1,C10FB11,713706002,3297353013,,32
+914261000006119,Diabetes type 2 with nephropathy,C10FC,C10FC00,420279001,3035432019,,32
+914271000006114,Type II diabetes mellitus with nephropathy,C10FC-1,C10FC11,420279001,3013392012,,32
+914301000006111,Type 2 diabetes mellitus with diabetic cataract,C10FE,C10FE00,420756003,3688522015,,32
+914311000006114,Type II diabetes mellitus with diabetic cataract,C10FE-1,C10FE11,420756003,3688522015,,32
+914391000006116,Insulin treated Type 2 diabetes mellitus,C10FJ,C10FJ00,237599002,2967820013,,32
+928541000006117,Persistent proteinuria associated with type 2 diabetes mellitus,C10FL,C10FL00,421986006,2967751013,,32
+928551000006115,Type II diabetes mellitus with persistent proteinuria,C10FL-1,C10FL11,421986006,2967751013,,32
+928561000006118,Persistent microalbuminuria associated with type 2 diabetes mellitus,C10FM,C10FM00,420715001,2967769016,,32
+928571000006113,Type II diabetes mellitus with persistent microalbuminuria,C10FM-1,C10FM11,420715001,2967769016,,32
+928581000006111,Ketoacidosis in type 2 diabetes mellitus,C10FN,C10FN00,421750000,2967754017,,32
+928591000006114,Type II diabetes mellitus with ketoacidosis,C10FN-1,C10FN11,421750000,2967754017,,32
+928601000006118,Ketoacidotic coma in type 2 diabetes mellitus,C10FP,C10FP00,421847006,2618218019,,32
+928611000006115,Ketoacidotic coma in type II diabetes mellitus,C10FP-1,C10FP11,421847006,2618218019,,32
+938321000006116,Exudative maculopathy associated with type 2 diabetes mellitus,C10FQ,C10FQ00,421779007,2618237011,,32
+1488898011,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,C10FK,C10FK00,395204000,1488898011,,32
+850691000006118,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,C109K,C109K00,395204000,1488898011,,32
+7814951000006118,Acidosis due to type 2 diabetes mellitus,^ESCTAC781495,,721284006,3324865015,,31
+7067891000006114,Amyotrophy due to type 2 diabetes mellitus,^ESCTAM706789,,427027005,2675116010,,31
+7966931000006114,Angina associated with type 2 diabetes mellitus,^ESCTAN796693,,791000119109,2967773018,,32
+7966941000006116,Angina associated with type II diabetes mellitus,^ESCTAN796694,,791000119109,2967590010,,32
+8026021000006118,Ankle ulcer due to type 2 diabetes mellitus,^ESCTAN802602,,87441000119104,3010945019,,31
+12363241000006111,Autonomic neuropathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1236324,,712883005,3698371012,,31
+12363231000006118,Autonomic neuropathy with type 2 diabetes mellitus,^ESCT1236323,,712883005,3698370013,,31
+12363251000006113,Autonomic neuropathy with type II diabetes mellitus,^ESCT1236325,,712883005,3698454012,,31
+12370601000006113,Blindness co-occurrent and due to type 2 diabetes mellitus,^ESCT1237060,,60951000119105,3670697018,,31
+8019511000006116,Blindness due to type 2 diabetes mellitus,^ESCTBL801951,,60951000119105,3012674017,,31
+7306751000006110,Brittle type 2 diabetes mellitus,^ESCTBR730675,,445353002,2967761018,,31
+7306761000006112,Brittle type II diabetes mellitus,^ESCTBR730676,,445353002,2870780015,,31
+12332111000006115,Cataract co-occurrent and due to diabetes mellitus type 2,^ESCT1233211,,420756003,3687731016,,32
+12332101000006118,Cataract due to diabetes mellitus type 2,^ESCT1233210,,420756003,12332101000006118,,32
+8120391000006114,Cheiropathy due to type 2 diabetes mellitus,^ESCTCH812039,,368591000119109,3288506012,,31
+7966871000006118,Chronic kidney disease due to type 2 diabetes mellitus,^ESCTCH796687,,771000119108,3013487011,,31
+7966791000006111,Chronic kidney disease stage 1 due to type 2 diabetes mellitus,^ESCTCH796679,,751000119104,3013056018,,31
+7966811000006110,Chronic kidney disease stage 1 due to type II diabetes mellitus,^ESCTCH796681,,751000119104,3035118012,,31
+7966761000006115,Chronic kidney disease stage 2 due to type 2 diabetes mellitus,^ESCTCH796676,,741000119101,3013063018,,31
+7966781000006113,Chronic kidney disease stage 2 due to type II diabetes mellitus,^ESCTCH796678,,741000119101,3035128015,,31
+7966691000006116,Chronic kidney disease stage 3 due to type 2 diabetes mellitus,^ESCTCH796669,,731000119105,3013103018,,31
+7966711000006118,Chronic kidney disease stage 3 due to type II diabetes mellitus,^ESCTCH796671,,731000119105,3035131019,,31
+7966641000006113,Chronic kidney disease stage 4 due to type 2 diabetes mellitus,^ESCTCH796664,,721000119107,3013100015,,31
+7966661000006112,Chronic kidney disease stage 4 due to type II diabetes mellitus,^ESCTCH796666,,721000119107,3035100014,,31
+7966611000006114,Chronic kidney disease stage 5 due to type 2 diabetes mellitus,^ESCTCH796661,,711000119100,3013043013,,31
+7966631000006115,Chronic kidney disease stage 5 due to type II diabetes mellitus,^ESCTCH796663,,711000119100,3035119016,,31
+7966901000006118,Chronic renal impairment due to type 2 diabetes mellitus,^ESCTCH796690,,771000119108,3013552014,,31
+7966881000006115,Chronic renal impairment due to type II diabetes mellitus,^ESCTCH796688,,771000119108,3013064012,,31
+7997131000006112,Complication due to diabetes mellitus type 2,^ESCTCO799713,,12811000119100,3289842015,,31
+12370761000006117,Cranial nerve palsy co-occurrent and due to type 2 diabetes mellitus,^ESCT1237076,,87921000119104,3698358014,,31
+8026181000006118,Cranial nerve palsy due to type 2 diabetes mellitus,^ESCTCR802618,,87921000119104,3013040011,,31
+12370751000006119,Cranial nerve palsy with type 2 diabetes mellitus,^ESCT1237075,,87921000119104,3698357016,,31
+12370771000006112,Cranial nerve palsy with type II diabetes mellitus,^ESCT1237077,,87921000119104,3698456014,,31
+3209441000006114,Diabetes mellitus type 2,^ESCTDI320944,,44054006,197763012,,32
+6204751000006114,Diabetes mellitus type 2 in nonobese,^ESCTDI620475,,359642000,474213016,,31
+3825731000006114,Diabetes mellitus type 2 in obese,^ESCTDI382573,,81531005,200951011,,31
+6979251000006110,Diabetes mellitus type 2 with ketoacidotic coma,^ESCTDI697925,,421847006,3035601012,,32
+7968751000006116,Diabetes mellitus type 2 without retinopathy,^ESCTDI796875,,1481000119100,3013049012,,31
+3209431000006116,Diabetes mellitus type II,^ESCTDI320943,,44054006,73465010,,32
+616481000006119,"Diabetes mellitus, adult onset, + neurological manifestation",C1061,C106100,421326000,2618196010,,32
+616491000006116,"Diabetes mellitus, adult onset, + ophthalmic manifestation",C1051,C105100,422099009,2618233010,,32
+616511000006110,"Diabetes mellitus, adult onset, no mention of complication",C1001,C100100,313436004,457329019,,32
+292483016,"Diabetes mellitus, adult onset, with hyperosmolar coma",C1021,C102100,190331003,292483016,,32
+616531000006116,"Diabetes mellitus, adult onset, with ketoacidosis",C1011,C101100,421750000,2618220016,,32
+616541000006114,"Diabetes mellitus, adult onset, with ketoacidotic coma",C1031,C103100,421847006,2618218019,,32
+12718861000006118,"Diabetes mellitus, adult onset, with no mention of complication",^ESCT1271886,,532411000000102,1188841000000119,,31
+616551000006111,"Diabetes mellitus, adult onset, with renal manifestation",C1041,C104100,420279001,2615535015,,32
+5109461000006115,Diabetes type 2 on insulin,^ESCTDI510946,,237599002,3037103012,,32
+479571000000110,Diabetes type 2 review,66Ao,66Ao.00,279321000000104,479571000000110,,1
+7067901000006113,Diabetes type 2 with amyotrophy,^ESCTDI706790,,427027005,3035608018,,31
+6959811000006110,Diabetes type 2 with cataract,^ESCTDI695981,,420756003,3035281015,,32
+9313441000006115,Diabetes type 2 with diabetic ulcer of left foot,^ESCTDI931344,,10660471000119109,3332262016,,31
+9313581000006113,Diabetes type 2 with diabetic ulcer of right foot,^ESCTDI931358,,10661671000119102,3332265019,,31
+9313011000006110,"Diabetes type 2 with diabetic ulcer of toe, skin breakdown",^ESCTDI931301,,10656271000119102,3041173019,,31
+6977431000006113,Diabetes type 2 with ketoacidosis,^ESCTDI697743,,421750000,3035594017,,32
+6969931000006116,Diabetes type 2 with neurological disorder,^ESCTDI696993,,421326000,3035455016,,32
+6982521000006119,Diabetes type 2 with retinopathy,^ESCTDI698252,,422034002,3035295017,,32
+8084961000006111,Diabetes type II review,^ESCTDI808496,,279321000000104,1667931000000115,,1
+12344821000006114,Diabetes type II with amyotrophy,^ESCT1234482,,427027005,3698455013,,31
+7966921000006111,Diabetic Charcot's arthropathy associated with type 2 diabetes mellitus,^ESCTDI796692,,781000119106,2967410012,,31
+7966951000006119,Diabetic angina pectoris associated with type 2 diabetes mellitus,^ESCTDI796695,,791000119109,2967662015,,32
+7696801000006111,Diabetic autonomic neuropathy due to type 2 diabetes mellitus,^ESCTDI769680,,712883005,3286275018,,31
+12702391000006115,Diabetic cataract associated with type 2 diabetes mellitus,^ESCT1270239,,420756003,2967753011,,32
+6959801000006112,Diabetic cataract associated with type II diabetes mellitus,^ESCTDI695980,,420756003,2618240011,,32
+7966891000006117,Diabetic chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796689,,771000119108,3013087016,,31
+7969051000006111,Diabetic dermopathy associated with diabetes mellitus type 2,^ESCTDI796905,,1531000119102,2967047016,,31
+7966831000006116,Diabetic dyslipidemia associated with type 2 diabetes mellitus,^ESCTDI796683,,761000119102,2967622019,,31
+7969011000006110,Diabetic foot ulcer associated with type II diabetes mellitus,^ESCTDI796901,,1521000119100,2967599011,,31
+7966911000006115,Diabetic neuropathic arthropathy associated with type 2 diabetes mellitus,^ESCTDI796691,,781000119106,2967407017,,31
+12704961000006118,Diabetic oculopathy associated with type 2 diabetes mellitus,^ESCT1270496,,422099009,2967746019,,32
+12762301000006111,Diabetic oculopathy associated with type 2 diabetes mellitus,^ESCT1276230,,422099009,914051000006113,,32
+6983691000006114,Diabetic oculopathy associated with type II diabetes mellitus,^ESCTDI698369,,422099009,2618233010,,32
+7968941000006115,Diabetic peripheral neuropathy associated with type 2 diabetes mellitus,^ESCTDI796894,,1511000119107,2967635011,,31
+7968951000006118,Diabetic peripheral neuropathy associated with type II diabetes mellitus,^ESCTDI796895,,1511000119107,2967619016,,31
+12704981000006111,Diabetic retinopathy associated with type 2 diabetes mellitus,^ESCT1270498,,422034002,2967760017,,32
+6982511000006110,Diabetic retinopathy associated with type II diabetes mellitus,^ESCTDI698251,,422034002,2618241010,,32
+7966801000006112,Diabetic stage 1 chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796680,,751000119104,3013102011,,31
+7966771000006110,Diabetic stage 2 chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796677,,741000119101,3013120019,,31
+7966701000006116,Diabetic stage 3 chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796670,,731000119105,3013036019,,31
+7966651000006110,Diabetic stage 4 chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796665,,721000119107,3013038018,,31
+7966621000006118,Diabetic stage 5 chronic renal impairment due to type 2 diabetes mellitus,^ESCTDI796662,,711000119100,3013094018,,31
+9313421000006110,Diabetic ulcer of left foot due to diabetes mellitus type 2,^ESCTDI931342,,10660471000119109,3332232010,,31
+9313571000006110,Diabetic ulcer of right foot due to diabetes mellitus type 2,^ESCTDI931357,,10661671000119102,3332263014,,31
+7968811000006114,Diabetic vitreous haemorrhage associated with type 2 diabetes mellitus,^ESCTDI796881,,1491000119102,2967787018,,31
+7968821000006118,Diabetic vitreous haemorrhage associated with type II diabetes mellitus,^ESCTDI796882,,1491000119102,2967546017,,31
+7968841000006113,Diabetic vitreous hemorrhage associated with type 2 diabetes mellitus,^ESCTDI796884,,1491000119102,2967778010,,31
+7968831000006115,Diabetic vitreous hemorrhage associated with type II diabetes mellitus,^ESCTDI796883,,1491000119102,2967698011,,31
+7086021000006115,Dietary advice for type II diabetes,^ESCTDI708602,,428274007,1642521000000119,,32
+7965021000006116,Disorder associated with well controlled type 2 diabetes mellitus,^ESCTDI796502,,201000119106,2968058011,,31
+6982151000006118,Disorder due to type II diabetes mellitus,^ESCTDI698215,,422014003,3013092019,,32
+12336881000006117,Disorder of eye co-occurrent and due to type 2 diabetes mellitus,^ESCT1233688,,422099009,3698441017,,32
+12336871000006115,Disorder of eye with type 2 diabetes mellitus,^ESCT1233687,,422099009,12336871000006115,,32
+7966841000006114,Dyslipidemia associated with type II diabetes mellitus,^ESCTDY796684,,761000119102,2967669012,,31
+8035211000006110,Dyslipidemia with high density lipoprotein below reference range and triglyceride above reference range due to type 2 diabetes mellitus,^ESCTDY803521,,111231000119109,3011558015,,31
+8027531000006113,End stage renal disease on dialysis due to type 2 diabetes mellitus,^ESCTEN802753,,90791000119104,3013806012,,31
+7082021000006119,Erectile dysfunction associated with type 2 diabetes mellitus,^ESCTER708202,,428007007,2694743010,,31
+12346071000006114,Erectile dysfunction co-occurrent and due to type 2 diabetes mellitus,^ESCT1234607,,428007007,3698398011,,31
+12346061000006119,Erectile dysfunction with type 2 diabetes mellitus,^ESCT1234606,,428007007,3698397018,,31
+12705011000006116,Exudative maculopathy associated with type 2 diabetes mellitus,^ESCT1270501,,421779007,2967775013,,32
+6977971000006119,Exudative maculopathy associated with type II diabetes mellitus,^ESCTEX697797,,421779007,2618237011,,32
+12335681000006111,Exudative maculopathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1233568,,421779007,3698530017,,32
+938331000006118,Exudative maculopathy with type 2 diabetes mellitus,C10FQ-1,C10FQ11,421779007,3698529010,,32
+12335671000006113,Exudative maculopathy with type 2 diabetes mellitus,^ESCT1233567,,421779007,12335671000006113,,32
+7969001000006112,Foot ulcer due to type 2 diabetes mellitus,^ESCTFO796900,,1521000119100,3013067017,,31
+7969021000006119,Foot ulcer due to type II diabetes mellitus,^ESCTFO796902,,1521000119100,3013081015,,31
+8026041000006113,Forefoot ulcer due to type 2 diabetes mellitus,^ESCTFO802604,,87461000119100,3013415011,,31
+6975211000006112,Gangrene associated with type 2 diabetes mellitus,^ESCTGA697521,,421631007,6975211000006112,,32
+6975221000006116,Gangrene associated with type II diabetes mellitus,^ESCTGA697522,,421631007,2618206011,,32
+12363691000006117,Gastroparesis co-occurrent and due to type 2 diabetes mellitus,^ESCT1236369,,713703005,3698411019,,32
+7708071000006119,Gastroparesis due to diabetes mellitus type II,^ESCTGA770807,,713703005,3297368014,,32
+12705081000006111,Gastroparesis due to type 2 diabetes mellitus,^ESCT1270508,,713703005,3297356017,,32
+12363681000006115,Gastroparesis with type 2 diabetes mellitus,^ESCT1236368,,713703005,12363681000006115,,32
+8016791000006114,Glaucoma due to type 2 diabetes mellitus,^ESCTGL801679,,41911000119107,3010949013,,31
+7480661000006114,H/O diabetes mellitus type 2,^ESCTHO748066,,472969004,2242161000000116,,31
+8026031000006115,Heel AND/OR midfoot ulcer due to type 2 diabetes mellitus,^ESCTHE802603,,87451000119102,3013150010,,31
+7480671000006119,History of diabetes mellitus type 2,^ESCTHI748067,,472969004,2955466013,,31
+7480681000006116,History of diabetes mellitus type II,^ESCTHI748068,,472969004,2955471018,,31
+7480741000006116,History of maturity onset diabetes mellitus in young,^ESCTHI748074,,472972006,2955489017,,31
+8119451000006114,Hyperglycaemia due to type 2 diabetes mellitus,^ESCTHY811945,,368051000119109,3285573018,,31
+8119461000006111,Hyperglycemia due to type 2 diabetes mellitus,^ESCTHY811946,,368051000119109,3285562013,,31
+8043301000006116,Hyperlipidaemia due to type 2 diabetes mellitus,^ESCTHY804330,,137931000119102,3013435012,,31
+8043311000006118,Hyperlipidemia due to type 2 diabetes mellitus,^ESCTHY804331,,137931000119102,3013405017,,31
+1667891000000113,Hyperosmolar non-ketotic state in type II diabetes mellitus,C10FK-1,C10FK11,395204000,1667891000000113,,32
+8040331000006118,Hypertension concurrent and due to end stage renal disease on dialysis due to type 2 diabetes mellitus,^ESCTHY804033,,127991000119101,3013758011,,31
+8022361000006113,Hypertension in chronic kidney disease due to type 2 diabetes mellitus,^ESCTHY802236,,71421000119105,3014033017,,31
+8022371000006118,Hypertension in chronic kidney disease due to type II diabetes mellitus,^ESCTHY802237,,71421000119105,3035111018,,31
+8044081000006112,Hypertension in chronic kidney disease stage 2 due to type 2 diabetes mellitus,^ESCTHY804408,,140131000119102,3013117010,,31
+8044091000006110,Hypertension in chronic kidney disease stage 2 due to type II diabetes mellitus,^ESCTHY804409,,140131000119102,3035152010,,31
+8044061000006119,Hypertension in chronic kidney disease stage 3 due to type 2 diabetes mellitus,^ESCTHY804406,,140121000119100,3013055019,,31
+8044071000006114,Hypertension in chronic kidney disease stage 3 due to type II diabetes mellitus,^ESCTHY804407,,140121000119100,3035146014,,31
+8044041000006118,Hypertension in chronic kidney disease stage 4 due to type 2 diabetes mellitus,^ESCTHY804404,,140111000119107,3014010018,,31
+8044051000006116,Hypertension in chronic kidney disease stage 4 due to type II diabetes mellitus,^ESCTHY804405,,140111000119107,3035138013,,31
+8044011000006117,Hypertension in chronic kidney disease stage 5 due to type 2 diabetes mellitus,^ESCTHY804401,,140101000119109,3013074010,,31
+8044021000006113,Hypertension in chronic kidney disease stage 5 due to type II diabetes mellitus,^ESCTHY804402,,140101000119109,3035151015,,31
+8037841000006115,Hypoglycaemia due to type 2 diabetes mellitus,^ESCTHY803784,,120731000119103,3011938013,,31
+8037541000006117,Hypoglycaemia unawareness in type 2 diabetes mellitus,^ESCTHY803754,,119831000119106,3012435019,,31
+7783451000006114,Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II,^ESCTHY778345,,719216001,7783451000006114,,32
+8037851000006118,Hypoglycemia due to type 2 diabetes mellitus,^ESCTHY803785,,120731000119103,3011648013,,31
+8037551000006115,Hypoglycemia unawareness in type 2 diabetes mellitus,^ESCTHY803755,,119831000119106,3010739018,,31
+11927561000006118,Hypoglycemic coma co-occurrent and due to diabetes mellitus type II,^ESCT1192756,,719216001,3315456014,,32
+8025151000006118,Insulin reactive hypoglycaemia in type 2 diabetes mellitus,^ESCTIN802515,,84361000119102,3013384015,,31
+8025161000006116,Insulin reactive hypoglycemia in type 2 diabetes mellitus,^ESCTIN802516,,84361000119102,3013375015,,31
+8044221000006116,Ischaemic foot ulcer due to type 2 diabetes mellitus,^ESCTIS804422,,140521000119107,3013655018,,31
+8044231000006118,Ischemic foot ulcer due to type 2 diabetes mellitus,^ESCTIS804423,,140521000119107,3013637010,,31
+6977421000006110,Ketoacidosis in type II diabetes mellitus,^ESCTKE697742,,421750000,2618220016,,32
+12704991000006114,Ketoacidotic coma in type 2 diabetes mellitus,^ESCT1270499,,421847006,2967777017,,32
+6951281000006117,Kidney disorder associated with type 2 diabetes mellitus,^ESCTKI695128,,420279001,2623051017,,32
+7306771000006117,Labile type II diabetes mellitus,^ESCTLA730677,,445353002,2870781016,,31
+8034861000006113,Leg ulcer due to type 2 diabetes mellitus,^ESCTLE803486,,110171000119107,3013967019,,31
+12344801000006116,Lumbosacral radiculoplexus neuropathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1234480,,427027005,3698349019,,31
+12344811000006118,Lumbosacral radiculoplexus neuropathy with type 2 diabetes mellitus,^ESCT1234481,,427027005,3698351015,,31
+5109621000006112,MODY - Maturity onset diabetes glucokinase-related,^ESCTMO510962,,237604008,356087019,,32
+8030611000006116,Macular edema and retinopathy due to type 2 diabetes mellitus,^ESCTMA803061,,97331000119101,3013589012,,31
+12085851000006112,Macular edema co-occurrent and due to type 2 diabetes mellitus,^ESCT1208585,,769220000,3690543018,,31
+12085861000006114,Macular edema due to type 2 diabetes mellitus,^ESCT1208586,,769220000,3690545013,,31
+8030601000006119,Macular oedema and retinopathy due to type 2 diabetes mellitus,^ESCTMA803060,,97331000119101,3013603019,,31
+12085871000006119,Macular oedema co-occurrent and due to type 2 diabetes mellitus,^ESCT1208587,,769220000,3690547017,,31
+12085841000006110,Macular oedema due to type 2 diabetes mellitus,^ESCT1208584,,769220000,3690546014,,31
+223291000000111,Maturity onset diabetes,C1001-1,C100111,44054006,493774016,,32
+5109561000006119,"Maturity onset diabetes of the young, type 2",^ESCTMA510956,,237604008,2967875018,,32
+8027521000006110,Microalbuminuria due to type 2 diabetes mellitus,^ESCTMI802752,,90781000119102,3013121015,,31
+12370951000006116,Mild nonproliferative retinopathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1237095,,138911000119106,3689168016,,31
+8043621000006117,Mild nonproliferative retinopathy due to type 2 diabetes mellitus,^ESCTMI804362,,138911000119106,3013173019,,31
+7966571000006116,Mixed hyperlipidaemia associated with type II diabetes mellitus,^ESCTMI796657,,701000119103,2967481018,,31
+7966561000006111,Mixed hyperlipidaemia due to type 2 diabetes mellitus,^ESCTMI796656,,701000119103,3014148013,,31
+7966581000006118,Mixed hyperlipidemia associated with type II diabetes mellitus,^ESCTMI796658,,701000119103,2967508012,,31
+7966591000006115,Mixed hyperlipidemia due to type 2 diabetes mellitus,^ESCTMI796659,,701000119103,3014059019,,31
+7966601000006111,Mixed hyperlipidemia due to type II diabetes mellitus,^ESCTMI796660,,701000119103,3014999019,,31
+12370961000006119,Moderate nonproliferative retinopathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1237096,,138921000119104,3690262019,,31
+8043631000006119,Moderate nonproliferative retinopathy due to type 2 diabetes mellitus,^ESCTMO804363,,138921000119104,3013599019,,31
+12702401000006118,Mononeuropathy associated with type 2 diabetes mellitus,^ESCT1270240,,420436000,2967756015,,32
+6954121000006112,Mononeuropathy associated with type II diabetes mellitus,^ESCTMO695412,,420436000,2618201018,,32
+12331061000006114,Mononeuropathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1233106,,420436000,3697666011,,32
+12331051000006112,Mononeuropathy with type 2 diabetes mellitus,^ESCT1233105,,420436000,12331051000006112,,32
+12485441000006119,NIDDM with peripheral circulatory disorder,^ESCT1248544,,422166005,674961000006118,,32
+8022381000006115,Nephrotic syndrome due to type 2 diabetes mellitus,^ESCTNE802238,,71441000119104,3013377011,,31
+12704971000006113,Neurologic disorder associated with type 2 diabetes mellitus,^ESCT1270497,,421326000,2623027010,,32
+6969921000006119,Neurologic disorder associated with type II diabetes mellitus,^ESCTNE696992,,421326000,2618196010,,32
+12334131000006118,Neurological disorder co-occurrent and due to type 2 diabetes mellitus,^ESCT1233413,,421326000,3695405016,,32
+12334141000006111,Neurological disorder with diabetes type 2,^ESCT1233414,,421326000,12334141000006111,,32
+8044241000006111,Neuropathic foot ulcer due to type 2 diabetes mellitus,^ESCTNE804424,,140531000119105,3013595013,,31
+8044171000006110,Neuropathic toe ulcer due to type 2 diabetes mellitus,^ESCTNE804417,,140381000119104,3013650011,,31
+8034251000006112,Neuropathic ulcer of midfoot AND/OR heel due to type 2 diabetes mellitus,^ESCTNE803425,,108781000119105,3013395014,,31
+8120381000006111,Neuropathy due to type 2 diabetes mellitus,^ESCTNE812038,,368581000119106,3286868011,,31
+12454141000006118,Non-insulin-dependent diabetes mellitus with gangrene,^ESCT1245414,,190390000,292584012,,31
+280581000006118,Non-insulin-dependent diabetes mellitus with multiple complications,C1093,C109300,190388001,292578014,,32
+280591000006115,Non-insulin-dependent diabetes mellitus with neuro comps,C1092,C109200,421326000,3695406015,,32
+587111000006111,Non-insulin-dependent diabetes mellitus with ophthalm comps,C1091,C109100,422099009,3698440016,,32
+280561000006111,Non-insulin-dependent diabetes mellitus with peripheral angiopathy,C109F,C109F00,314902007,459307013,,32
+587521000006111,Non-insulin-dependent diabetes mellitus with renal comps,C1090,C109000,420279001,2615535015,,32
+641581000006115,Non-insulin-dependent diabetes mellitus with retinopathy,C1096,C109600,422034002,3035295017,,32
+280551000006114,Non-insulin-dependent diabetes mellitus with ulcer,C1094,C109400,190389009,292580015,,32
+457328010,Non-insulin-dependent diabetes mellitus without complication,C1099,C109900,313436004,457328010,,32
+7969151000006110,Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus,^ESCTNO796915,,1551000119108,3013461011,,31
+7969161000006112,Nonproliferative diabetic retinopathy due to type II diabetes mellitus,^ESCTNO796916,,1551000119108,3013429012,,31
+12370401000006111,Nonproliferative retinopathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1237040,,1551000119108,3695766018,,31
+8022581000006111,Osteomyelitis due to type 2 diabetes mellitus,^ESCTOS802258,,72061000119104,3013159011,,31
+6985001000006110,Peripheral circulatory disorder associated with type 2 diabetes mellitus,^ESCTPE698500,,422166005,6985001000006110,,32
+6985011000006113,Peripheral circulatory disorder associated with type II diabetes mellitus,^ESCTPE698501,,422166005,2618204014,,32
+12370391000006114,Peripheral neuropathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1237039,,1511000119107,3695521012,,31
+12370381000006111,Peripheral neuropathy with type 2 diabetes,^ESCT1237038,,1511000119107,3695522017,,31
+8034881000006115,Peripheral sensory neuropathy due to type 2 diabetes mellitus,^ESCTPE803488,,110181000119105,3011875016,,31
+6959091000006114,Persistent microalbuminuria associated with type II diabetes mellitus,^ESCTPE695909,,420715001,2618209016,,32
+6981621000006113,Persistent proteinuria associated with type II diabetes mellitus,^ESCTPE698162,,421986006,2618210014,,32
+12363731000006113,Polyneuropathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1236373,,713706002,3696410013,,32
+7708121000006119,Polyneuropathy due to diabetes mellitus type II,^ESCTPO770812,,713706002,3297366013,,32
+306113018,"Pre-existing diabetes mellitus, non-insulin-dependent",L1806,L180600,199230006,306113018,,32
+4796321000006113,Pre-existing type 2 diabetes mellitus,^ESCTPR479632,,199230006,2967812011,,32
+7500261000006119,Pre-existing type 2 diabetes mellitus in pregnancy,^ESCTPR750026,,609567009,2967850017,,31
+11931861000006112,Pre-existing type 2 diabetes mellitus in pregnancy,^ESCT1193186,,237627000,1988741000006117,,32
+1988741000006117,Pregnancy and non-insulin-dependent diabetes mellitus,L180B,,237627000,356133011,,32
+5110001000006118,Pregnancy and type 2 diabetes mellitus,^ESCTPR511000,,237627000,2967837018,,32
+7968881000006119,Proliferative diabetic retinopathy due to type 2 diabetes mellitus,^ESCTPR796888,,1501000119109,3013241019,,31
+7968891000006116,Proliferative diabetic retinopathy due to type II diabetes mellitus,^ESCTPR796889,,1501000119109,3013203014,,31
+8030631000006110,Proliferative retinopathy with retinal edema due to type 2 diabetes mellitus,^ESCTPR803063,,97341000119105,3012549013,,31
+8030621000006112,Proliferative retinopathy with retinal oedema due to type 2 diabetes mellitus,^ESCTPR803062,,97341000119105,3012533011,,31
+8048421000006113,Proteinuria due to type 2 diabetes mellitus,^ESCTPR804842,,157141000119108,3013070018,,31
+12370571000006118,Retinal edema co-occurrent and due to type 2 diabetes mellitus,^ESCT1237057,,28331000119107,3699924017,,31
+8014021000006118,Retinal edema due to type 2 diabetes mellitus,^ESCTRE801402,,28331000119107,3012515017,,31
+12370561000006113,Retinal edema with type 2 diabetes mellitus,^ESCT1237056,,28331000119107,3699923011,,31
+12370841000006111,Retinal ischaemia co-occurrent and due to type 2 diabetes mellitus,^ESCT1237084,,104961000119108,3700115018,,31
+8032791000006115,Retinal ischaemia due to type 2 diabetes mellitus,^ESCTRE803279,,104961000119108,3013184014,,31
+12370831000006118,Retinal ischaemia with type 2 diabetes mellitus,^ESCT1237083,,104961000119108,3700114019,,31
+12370861000006110,Retinal ischemia co-occurrent and due to type 2 diabetes mellitus,^ESCT1237086,,104961000119108,3700181017,,31
+8032801000006119,Retinal ischemia due to type 2 diabetes mellitus,^ESCTRE803280,,104961000119108,3013140014,,31
+12370851000006113,Retinal ischemia with type 2 diabetes mellitus,^ESCT1237085,,104961000119108,3700116017,,31
+12370551000006111,Retinal oedema co-occurrent and due to type 2 diabetes mellitus,^ESCT1237055,,28331000119107,3699920014,,31
+8014011000006114,Retinal oedema due to type 2 diabetes mellitus,^ESCTRE801401,,28331000119107,3012510010,,31
+12370541000006114,Retinal oedema with type 2 diabetes mellitus,^ESCT1237054,,28331000119107,3699921013,,31
+12336541000006114,Retinopathy co-occurrent and due to type 2 diabetes mellitus,^ESCT1233654,,422034002,3699409016,,32
+12336531000006116,Retinopathy with type 2 diabetes mellitus,^ESCT1233653,,422034002,12336531000006116,,32
+12370701000006118,Rubeosis iridis co-occurrent and due to type 2 diabetes mellitus,^ESCT1237070,,82551000119103,3700135017,,31
+8024751000006115,Rubeosis iridis due to type 2 diabetes mellitus,^ESCTRU802475,,82551000119103,3013229014,,31
+12370691000006118,Rubeosis iridis with type 2 diabetes mellitus,^ESCT1237069,,82551000119103,3700134018,,31
+8022571000006113,Severe malnutrition due to type 2 diabetes mellitus,^ESCTSE802257,,72051000119101,3013506019,,31
+8032031000006116,Skin ulcer due to type 2 diabetes mellitus,^ESCTSK803203,,102621000119101,3312989014,,31
+9313001000006112,Skin ulcer of toe due to diabetes mellitus type 2,^ESCTSK931300,,10656271000119102,3334529012,,31
+7069481000006115,Small vessel disease due to type 2 diabetes mellitus,^ESCTSM706948,,427134009,2674133011,,31
+8030741000006111,Stasis ulcer due to type 2 diabetes mellitus,^ESCTST803074,,97621000119107,3013573014,,31
+8034261000006114,Suspected glaucoma due to type 2 diabetes mellitus,^ESCTSU803426,,108791000119108,3035125017,,31
+12370681000006116,Traction retinal detachment co-occurrent and due to type 2 diabetes mellitus,^ESCT1237068,,82541000119100,3699475011,,31
+8024741000006117,Traction retinal detachment due to type 2 diabetes mellitus,^ESCTTR802474,,82541000119100,3013192017,,31
+12370671000006119,Traction retinal detachment with type 2 diabetes mellitus,^ESCT1237067,,82541000119100,3699474010,,31
+8050101000006114,Type 2 diabetes mellitus controlled by diet,^ESCTTY805010,,164971000119101,3013433017,,31
+6204741000006112,Type 2 diabetes mellitus in nonobese,^ESCTTY620474,,359642000,2967844010,,31
+3825721000006111,Type 2 diabetes mellitus in obese,^ESCTTY382572,,81531005,2967826019,,31
+2288071000000116,Type 2 diabetes mellitus in remission,C10P1-1,C10P111,703138006,3007259013,,32
+7281511000006118,Type 2 diabetes mellitus uncontrolled,^ESCTTY728151,,443694000,3321322011,,32
+7288191000006110,Type 2 diabetes mellitus well controlled,^ESCTTY728819,,444110003,2967750014,,31
+2656981000006116,Type 2 diabetes mellitus with acanthosis nigricans,^ESCTTY265698,,9859006,2967883012,,31
+12450751000006113,Type 2 diabetes mellitus with gangrene,^ESCT1245075,,190390000,292583018,,31
+4758011000006112,Type 2 diabetes mellitus with hyperosmolar coma,^ESCTTY475801,,190331003,2967818010,,32
+1665721000000112,Type 2 diabetic dietary review,66At1-1,66At111,754121000000107,1665721000000112,,1
+8012081000006110,Type 2 diabetic on diet only,^ESCTTY801208,,24481000000101,2201281000000117,,31
+8012061000006117,Type 2 diabetic on insulin,^ESCTTY801206,,24471000000103,2201341000000118,,31
+2288061000000111,Type II diabetes mellitus in remission,C10P1,C10P100,703138006,3007241010,,32
+7288201000006113,Type II diabetes mellitus well controlled,^ESCTTY728820,,444110003,2840651011,,31
+12489851000006117,Type II diabetes mellitus with exudative maculopathy,^ESCT1248985,,421779007,938331000006118,,32
+12450771000006115,Type II diabetes mellitus with gangrene,^ESCT1245077,,190390000,292582011,,31
+1667921000000117,Type II diabetes mellitus with gastroparesis,C10FR-1,C10FR11,713703005,3698412014,,32
+12702411000006115,Type II diabetes mellitus with neurological complications,^ESCT1270241,,421326000,84931000006113,,32
+12702421000006111,Type II diabetes mellitus with ophthalmic complications,^ESCT1270242,,422099009,12702421000006111,,32
+8012091000006113,Type II diabetes on diet only,^ESCTTY801209,,24481000000101,1667911000000111,,1
+8012071000006112,Type II diabetes on insulin,^ESCTTY801207,,24471000000103,1667901000000114,,31
+1658901000000118,Type II diabetic dietary review,66At1,66At100,754121000000107,1658901000000118,,1
+9313431000006113,Ulcer of left foot co-occurrent and due to diabetes mellitus type 2,^ESCTUL931343,,10660471000119109,3332260012,,31
+8034871000006118,Ulcer of lower extremity due to diabetes mellitus type 2,^ESCTUL803487,,110171000119107,3042950011,,31
+8034851000006111,Ulcer of lower extremity due to type 2 diabetes mellitus,^ESCTUL803485,,110171000119107,3035165018,,31
+9313591000006111,Ulcer of right foot co-occurrent and due to diabetes mellitus type 2,^ESCTUL931359,,10661671000119102,3332301011,,31
+8032051000006111,Ulcer of skin co-occurrent and due to type 2 diabetes mellitus,^ESCTUL803205,,102621000119101,3314163014,,31
+8032041000006114,Ulcer of skin co-occurrent and due to type II diabetes mellitus,^ESCTUL803204,,102621000119101,3313356011,,31
+8044181000006113,Ulcer of toe due to type 2 diabetes mellitus,^ESCTUL804418,,140391000119101,3013112016,,31
+7306781000006119,Unstable type II diabetes mellitus,^ESCTUN730678,,445353002,2870782011,,31

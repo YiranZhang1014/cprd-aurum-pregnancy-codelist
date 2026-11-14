@@ -1,3 +1,5 @@
-MedCodeId,OriginalReadCode,CleansedReadCode,Term,SnomedCTConceptId,SnomedCTDescriptionId,EmisCodeCategoryId
-1751441000006116,12521-1,1252111,Family history of diabetes mellitus type II,430679000,2773645012,7
-2773645012,12521,1252100,Family history of diabetes mellitus type 2,430679000,2773645012,7
+MedCodeId,Term,OriginalReadCode,CleansedReadCode,SnomedCTConceptId,SnomedCTDescriptionId,Release,EmisCodeCategoryId
+1751441000006116,Family history of diabetes mellitus type II,12521-1,1252111,430679000,2773645012,,7
+2773645012,Family history of diabetes mellitus type 2,12521,1252100,430679000,2773645012,,7
+7790731000006115,Maternal history of diabetes mellitus type 2,^ESCTMA779073,,719763000,3317737016,,31
+7587011000006110,Maternal history of non-insulin dependent diabetes mellitus,^ESCTMA758701,,704146003,3023440015,,31
